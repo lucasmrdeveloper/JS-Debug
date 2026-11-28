@@ -3,8 +3,7 @@ import { useContext } from 'react'
 import Presets from '../features/presets/components/Presets'
 import Editor from '../features/editor/components/Editor'
 import ColunaDireita from '../layouts/ColunaDireita/ColunaDireita'
-
-import Notificacao from '../layouts/Notificacao/Notificacao'
+import Notificacao from '../shared/components/Notificacao'
 
 import "./styles/reset.css"
 import "./styles/base.css"
