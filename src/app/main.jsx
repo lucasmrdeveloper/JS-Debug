@@ -14,6 +14,8 @@ import { EstadoContext } from '../context/EstadoContext.jsx'
 import { PresetContext } from '../context/PresetContext.jsx'
 import { NotificacaoContext } from '../context/NotificacaoContext.jsx'
 
+import { carregarPresets } from '../features/presets/services/presetStorage.js'
+import { salvarPresets } from '../features/presets/services/presetStorage.js'
 
 const router = createBrowserRouter([
   { path: "/", element: <App /> },
@@ -21,7 +23,7 @@ const router = createBrowserRouter([
 ])
 
 const Root = () => {
-    const [preset, setPreset] = useState([])
+    const [preset, setPreset] = useState(() => carregarPresets())
 
     const [notificacao, setNotificacao] = useState(false)
     
@@ -38,9 +40,10 @@ const Root = () => {
     })
 
     useEffect(() => {
-      localStorage.setItem("presets", JSON.stringify(preset))
+      console.log("Preset foi alterado")
+      salvarPresets(preset) 
     }, [preset])
-
+ 
     return (
       <>
         <EstadoContext.Provider value={ {estado, setEstado} }>
