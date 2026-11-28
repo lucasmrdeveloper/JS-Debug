@@ -2,7 +2,7 @@ import "./Notificacao.css"
 
 const Notificacao = ({ texto }) => {
     return (
-        <div className="notificacao-box">
+        <div className="notificacao">
             <p>{texto}</p>
         </div>
     )
