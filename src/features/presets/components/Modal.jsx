@@ -14,32 +14,32 @@ const Modal = () => {
 
     return (
         <>
-            <dialog className="preset-salvar" ref={dialogRef}>
-                <h2 className="preset-salvar-titulo">Salvar Preset</h2>
-                <p className="preset-salvar-texto">Salve o estilo para usar novamente depois.</p>
+            <dialog className="preset-modal" ref={dialogRef}>
+                <h2 className="preset-modal__titulo">Salvar Preset</h2>
+                <p className="preset-modal__descricao">Salve o estilo para usar novamente depois.</p>
 
-                <label htmlFor="preset-nome" >Nome do Preset</label>
+                <label htmlFor="preset-modal__label">Nome do Preset</label>
                 
                 <input 
                     type="text" 
                     id="preset-nome" 
                     ref={inputRef} 
                     onChange={() => setErro("")}
-                    style={{border: erro ? "1px solid red" : "1px solid #dedee3"}}
+                    className={`preset-modal__input${erro ? "--erro" : ""}`}
                 ></input>
 
-                {erro && <p className="preset-input-vazio">{erro}</p>}
+                {erro && <p className="preset-modal__erro">{erro}</p>}
 
-                <div className="preset-salvar-btns">
+                <div className="preset-modal__actions">
                     <button 
-                        className="preset-btn-cancelar" 
+                        className="preset-modal__cancelar" 
                         onClick={fechar}
                     >
                         Cancelar
                     </button>
 
                     <button 
-                        className="preset-btn-salvar"
+                        className="preset-modal__salvar"
                         onClick={() => handleSalvar(inputRef, setErro, fechar)}
                     >
                         Salvar Preset
@@ -48,7 +48,7 @@ const Modal = () => {
             </dialog>
 
             <button 
-                className="preset-btn-modal" 
+                className="preset-modal__trigger" 
                 onClick={abrir}
             >
                 Salvar Preset
