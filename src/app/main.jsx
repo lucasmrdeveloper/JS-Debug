@@ -9,7 +9,6 @@ import { useEffect, useState } from 'react'
 import LayoutPrincipal from '../layouts/LayoutPrincipal/LayoutPrincipal.jsx'
 import App from './App.jsx'
 import MeusPresets from '../features/presets/pages/MeusPresets.jsx'
-import Notificacao from '../layouts/Notificacao/Notificacao.jsx'
 
 import { EstadoContext } from '../context/EstadoContext.jsx'
 import { PresetContext } from '../context/PresetContext.jsx'
@@ -60,7 +59,7 @@ const Root = () => {
           </PresetContext.Provider>
         </EstadoContext.Provider>
 
-        {notificacao && (<Notificacao texto={notificacao}/>)}
+     
       </>
     )
 }
