@@ -8,6 +8,10 @@
     padding: 20px;
 }
 
+.preset-modal::backdrop {
+    background: rgba(0, 0, 0, 0.6);
+}
+
 .preset-modal__titulo {
     font-size: 20px;
     margin-bottom: 10px;
