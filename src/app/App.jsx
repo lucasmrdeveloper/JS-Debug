@@ -1,6 +1,5 @@
 import { useContext } from 'react'
 
-import Header from '../layouts/Header/Header'
 import Presets from '../features/presets/components/Presets'
 import Editor from '../features/editor/components/Editor'
 import ColunaDireita from '../layouts/ColunaDireita/ColunaDireita'
@@ -13,7 +12,6 @@ import "./styles/App.css"
 
 import { NotificacaoContext } from '../context/NotificacaoContext'
 
-
 const App = () => {
   const { notificacao } = useContext(NotificacaoContext)
 
@@ -21,7 +19,6 @@ const App = () => {
     <>
       {notificacao && (<Notificacao texto={notificacao}/>)}
       
-      <Header />
       <Presets />
 
       <div className="colunas">
