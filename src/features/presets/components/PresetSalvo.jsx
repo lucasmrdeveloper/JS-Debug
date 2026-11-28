@@ -11,22 +11,25 @@ const PresetSalvo = () => {
     const handleRemoverPreset = useHandleRemoverPreset()
 
     return (
-        <div className="presets-salvos-box">
+        <div className="meus-presets__itens">
             {preset.map((item) => {
                 const {id, nomePreset, codigoGerado} = item
                 
                 return (
-                    <div key={id} className="preset-salvo-box">
-                        <h2 className="preset-salvo-nome">{nomePreset}</h2>
+                    <div key={id} className="preset-salvo">
+                        <h2 className="preset-salvo__titulo">{nomePreset}</h2>
 
-                        <div className="preset-conteudo-box">
+                        <div className="preset-salvo__preview">
                             <ConsolePreview item={item} />
                         </div>
 
-                        <div className="preset-salvo-btns">
+                        <div className="preset-salvo__actions">
                             <BotaoCopiar codigo={codigoGerado}/>
 
-                            <button className="preset-salvo-excluir" onClick={() => handleRemoverPreset(id, setPreset)}>
+                            <button 
+                                className="preset-salvo__excluir" 
+                                onClick={() => handleRemoverPreset(id, setPreset)}
+                            >
                                 <img src="/excluir.svg" alt="Ícone de excluir" />
                                 Excluir
                             </button>

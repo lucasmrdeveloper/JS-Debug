@@ -1,4 +1,4 @@
-.meus-presets-container{
+.meus-presets {
     display: flex;
     gap: 20px;
     flex-direction: column;
@@ -6,24 +6,24 @@
     max-width: 1100px;
 }
 
-.presets-salvos-box{
+.meus-presets__itens {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 10px;
 }
 
-.preset-salvo-box{
+.preset-salvo {
     padding: 20px;
     background-color: #fff;
     border-radius: 10px;
     border: 1px solid #e7e4e4;
 }
 
-.preset-salvo-nome{
+.preset-salvo__titulo {
     margin-bottom: 10px;
 }
 
-.preset-conteudo-box{
+.preset-salvo__preview {
     background-color: #F8FAFC; 
     border: 1px solid #dedee3;
     border-radius: 10px;
@@ -31,37 +31,22 @@
     justify-content: center;
 }
 
-.preset-salvo-btns{
+.preset-salvo__actions {
     justify-content: right;
     display: flex;
     gap: 10px;
     margin-top: 20px;
 }
 
-.preset-salvo-copiar,
-.preset-salvo-excluir{
+.preset-salvo__excluir {
+    background: #ffd0d0;
+    color: #5d3c3c;
     display: flex;
     align-items: center;
     gap: 5px;
 }
 
-.preset-salvo-copiar{
-    background-color: #F8FAFC;
-    border: 1px solid #dedee3;
-    color: #000;
-}
-
-.preset-copiar-img{
-    width: 20px;
-    fill: #000;
-}
-
-.preset-salvo-excluir{
-    background: #ffd0d0;
-    color: #5d3c3c;
-}
-
-.preset-excluir-img{
+.preset-salvo__excluir img {
     width: 20px;
     fill: #5d3c3c;
 }
