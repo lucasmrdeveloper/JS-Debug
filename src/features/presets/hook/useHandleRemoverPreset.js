@@ -1,4 +1,4 @@
-import { useNotificacao } from "../../../shared/hooks/notificacao"
+import { useNotificacao } from "../../../shared/hooks/useNotificacao"
 
 export const useHandleRemoverPreset = () => {
     const notificar = useNotificacao()
