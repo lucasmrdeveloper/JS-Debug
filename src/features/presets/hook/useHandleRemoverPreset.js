@@ -1,13 +1,13 @@
-import notificacao from "../hook/notificacao"
+import { useNotificacao } from "../../../shared/hooks/notificacao"
 
 export const useHandleRemoverPreset = () => {
-    const { gerarNotificacao } = notificacao()
+    const notificar = useNotificacao()
     
     return (id, setPreset) => {
         setPreset(presetsAtuais => 
             presetsAtuais.filter(preset => preset.id !== id)
         )
 
-        gerarNotificacao("Preset removido!")
+        notificar("Preset removido!")
     }
 }

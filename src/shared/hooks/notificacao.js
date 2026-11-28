@@ -2,7 +2,7 @@ import { useContext } from "react"
 
 import { NotificacaoContext } from "../../context/NotificacaoContext"
 
-const notificacao = () => {
+export const useNotificacao = () => {
     const { setNotificacao } = useContext(NotificacaoContext)
 
     return (mensagem) => {
@@ -13,5 +13,3 @@ const notificacao = () => {
         }, 3000)
     }
 }
-
-export default notificacao

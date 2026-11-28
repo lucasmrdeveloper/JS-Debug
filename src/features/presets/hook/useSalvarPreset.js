@@ -1,7 +1,7 @@
 import { useContext } from "react"
-import { useGerarCodigo } from "../../../shared/hooks/useGerarCodigo"
 
-import notificacao from "./notificacao"
+import { useGerarCodigo } from "../../../shared/hooks/useGerarCodigo"
+import { useNotificacao } from "../../../shared/hooks/notificacao"
 
 import { EstadoContext } from "../../../context/EstadoContext"
 import { PresetContext } from "../../../context/PresetContext"
@@ -11,7 +11,7 @@ export const useSalvarPreset = () => {
     const { setPreset } = useContext(PresetContext)
 
     const codigoGerado = useGerarCodigo()
-    const notificar = notificacao()
+    const notificar = useNotificacao()
 
     return (nomePreset) => {
         const novoPreset = {
