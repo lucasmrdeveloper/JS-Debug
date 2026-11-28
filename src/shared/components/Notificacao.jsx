@@ -1,4 +1,4 @@
-import "./Notificacao.css"
+import "../styles/Notificacao.css"
 
 const Notificacao = ({ texto }) => {
     return (
