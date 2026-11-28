@@ -6,12 +6,12 @@ const ItemPreset = ({ tipo, descricao, mensagem, cor }) => {
     return (
         <button
             type="button"
-            className="preset-item"
+            className="preset__card"
             style={{ backgroundColor: cor }} 
             onClick={() => handlePreset(mensagem, cor)}
         >
-            <h2 className="preset-titulo">{tipo}</h2>
-            <p className="preset-descricao">{descricao}</p>
+            <h2 className="preset-card__titulo">{tipo}</h2>
+            <p className="preset-card__descricao">{descricao}</p>
         </button>
     )
 }
