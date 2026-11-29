@@ -1,7 +1,7 @@
 import { useRef, useState } from "react"
 
-import { useModalToggle } from "../hook/useModalToggle"
-import { useHandleSalvar } from "../hook/useHandleSalvar"
+import { useModalToggle } from "../hooks/useModalToggle"
+import { useHandleSalvar } from "../hooks/useHandleSalvar"
 
 import "../styles/Modal.css"
 

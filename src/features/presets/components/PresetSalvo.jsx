@@ -1,5 +1,5 @@
 import { useContext } from "react"
-import { useHandleRemoverPreset } from "../hook/useHandleRemoverPreset"
+import { useHandleRemoverPreset } from "../hooks/useHandleRemoverPreset"
 
 import { PresetContext } from "../../../context/PresetContext"
 
