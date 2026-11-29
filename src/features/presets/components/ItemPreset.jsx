@@ -1,6 +1,6 @@
 import { useHandlePreset } from "../hooks/useHandlePreset"
 
-const ItemPreset = ({ tipo, descricao, mensagem, cor }) => {
+const ItemPreset = ({ tipo, mensagem, cor }) => {
     const handlePreset = useHandlePreset()
 
     return (

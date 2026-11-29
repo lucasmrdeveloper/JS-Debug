@@ -8,11 +8,10 @@ const Presets = () => {
     return (
         <div className="presets">
             <div className="presets__itens">
-                {presetsIniciais.map(({ id, tipo, descricao, mensagem, cor }) =>
+                {presetsIniciais.map(({ id, tipo, mensagem, cor }) =>
                     <ItemPreset
                         key={id}
                         tipo={tipo}
-                        descricao={descricao}
                         mensagem={mensagem}
                         cor={cor}
                     />
