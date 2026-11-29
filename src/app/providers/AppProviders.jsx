@@ -1,30 +1,23 @@
 import { useEffect, useState } from "react"
 
 import { EstadoProvider } from "../../context/EstadoContext"
-import { PresetContext } from "../../context/PresetContext"
+import { PresetProvider } from "../../context/PresetContext"
 import { NotificacaoContext } from "../../context/NotificacaoContext"
 
 import { 
-    carregarPresets, 
     salvarPresets 
 } from "../../features/presets/services/presetStorage"
 
 export const AppProviders = ({ children }) => {
-    const [preset, setPreset] = useState(() => carregarPresets())
-
     const [notificacao, setNotificacao] = useState(false)
-
-    useEffect(() => {
-      salvarPresets(preset) 
-    }, [preset])
 
     return (
         <EstadoProvider>
-          <PresetContext.Provider value={{ preset, setPreset }}>
-            <NotificacaoContext.Provider value={{ notificacao, setNotificacao }}>
-                {children}
-            </NotificacaoContext.Provider>
-          </PresetContext.Provider>
+            <PresetProvider>
+                <NotificacaoContext.Provider value={{ notificacao, setNotificacao }}>
+                    {children}
+                </NotificacaoContext.Provider>
+            </PresetProvider>
         </EstadoProvider>
     )
 }
