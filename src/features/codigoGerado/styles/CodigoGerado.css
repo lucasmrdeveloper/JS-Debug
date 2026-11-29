@@ -31,7 +31,6 @@
     display: flex;
     position: relative;
     top: -23px;
-    white-space: pre;
 }
 
 .codigo__gerado::after {
