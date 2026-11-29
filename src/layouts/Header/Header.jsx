@@ -18,9 +18,14 @@ const links = [
 const Header = () => {
     return (
         <header className="header">
-            <NavLink to="/" className="header__logo">
-                <h1>JS Debug</h1>
-                <p>Gerador de console.logs personalizados</p>
+            <NavLink to="/" className="header__brand">
+                <div className="header__logo">
+                    <img className="header__logo-image" src="./braces.svg" alt="" />
+                </div>
+
+                <div className="header__title">
+                    <h1>js<span className="header__title-highlight">debug</span>.</h1>
+                </div>
             </NavLink>
           
             <nav>

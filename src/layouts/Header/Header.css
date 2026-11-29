@@ -7,8 +7,27 @@
     border-radius: 10px;
 }
 
-.header__logo {
+.header__brand {
+    display: flex;
+    gap: 10px;
     color: #000;
+}
+
+.header__logo {
+    background-color: #000;
+    border-radius: 10px;
+    padding: 10px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+}
+
+.header__logo-image {
+    filter: invert(1);
+}
+
+.header__title-highlight {
+    font-weight: 300;
 }
 
 .header__menu {
