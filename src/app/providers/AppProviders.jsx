@@ -10,8 +10,6 @@ import {
 } from "../../features/presets/services/presetStorage"
 
 export const AppProviders = ({ children }) => {
-    const [estado, setEstado] = useState(estadoInicial)
-
     const [preset, setPreset] = useState(() => carregarPresets())
 
     const [notificacao, setNotificacao] = useState(false)
