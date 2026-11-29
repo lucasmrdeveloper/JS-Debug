@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react"
 
-import { EstadoContext } from "../../context/EstadoContext"
+import { EstadoProvider } from "../../context/EstadoContext"
 import { PresetContext } from "../../context/PresetContext"
 import { NotificacaoContext } from "../../context/NotificacaoContext"
 
@@ -21,12 +21,12 @@ export const AppProviders = ({ children }) => {
     }, [preset])
 
     return (
-        <EstadoContext.Provider value={{ estado, setEstado }}>
+        <EstadoProvider>
           <PresetContext.Provider value={{ preset, setPreset }}>
             <NotificacaoContext.Provider value={{ notificacao, setNotificacao }}>
                 {children}
             </NotificacaoContext.Provider>
           </PresetContext.Provider>
-        </EstadoContext.Provider>
+        </EstadoProvider>
     )
 }
