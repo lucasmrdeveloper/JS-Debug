@@ -11,9 +11,6 @@ const CodigoGerado = () => {
 
     return (
         <div className="codigo">
-            <h2>Código Gerado</h2>
-            <p>Copie este trecho e cole no seu código Javascript.</p>
-
             <div className="codigo__painel">
                 <BotaoCopiar codigo={codigo}/>
 
