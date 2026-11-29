@@ -1,7 +1,7 @@
 import { createContext } from 'react'
 import { estadoInicial } from '../features/editor/data/estadoInicial'
 
-const EstadoContext = createContext(null)
+export const EstadoContext = createContext(null)
 
 export const EstadoProvider = ({ children }) => {
     const [estado, setEstado] = useState(estadoInicial)
