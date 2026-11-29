@@ -1,4 +1,4 @@
-import { createContext } from 'react'
+import { useState, createContext } from 'react'
 import { estadoInicial } from '../features/editor/data/estadoInicial'
 
 export const EstadoContext = createContext(null)
