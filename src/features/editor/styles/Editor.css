@@ -7,3 +7,8 @@
     flex-direction: column;
     gap: 30px;
 }
+
+.editor__titulo {
+    font-size: 18px;
+    font-weight: 600;
+}
