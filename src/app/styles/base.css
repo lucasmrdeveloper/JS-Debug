@@ -13,9 +13,9 @@ label {
 }
 
 input {
-    background-color: #F8FAFC;
+    background-color: #f7f6f2;
     border-radius: 10px;
-    border: 1px solid #dedee3;
+    border: none;
     padding: 10px;
     width: 100%;
 }
