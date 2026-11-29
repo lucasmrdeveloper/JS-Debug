@@ -6,10 +6,10 @@ const EditorPage = () => (
     <>
         <Presets />
 
-        <div className="colunas">
+        <main className="colunas">
           <Editor />
           <ColunaDireita />
-        </div>
+        </main>
     </>
 )
 
