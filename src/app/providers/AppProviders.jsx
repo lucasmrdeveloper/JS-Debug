@@ -9,18 +9,6 @@ import {
     salvarPresets 
 } from "../../features/presets/services/presetStorage"
 
-const estadoInicial = {
-    mensagem: "Debug: Verificando o código",
-    corTexto: "#FFFFFF",
-    corFundo: "#000000",
-    tamanhoFonte: "16px",
-    pesoFonte: "600",
-    espacamento: "10px 10px",
-    raioBorda: "5px",
-    borda: "none",
-    codigoGerado: ``
-}
-
 export const AppProviders = ({ children }) => {
     const [estado, setEstado] = useState(estadoInicial)
 
