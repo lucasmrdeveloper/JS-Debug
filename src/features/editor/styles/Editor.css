@@ -1,11 +1,11 @@
 .editor {
-    background-color: #e6e4dd;
+    background-color: #fff;
     padding: 20px;
-    border: 1px solid #e7e4e4;
     border-radius: 20px;
     display: flex;
     flex-direction: column;
     gap: 30px;
+    box-shadow: 2px 4px 12px #e5e5e5;
 }
 
 .editor__titulo {
