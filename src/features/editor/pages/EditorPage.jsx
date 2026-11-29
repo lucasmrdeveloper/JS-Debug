@@ -6,7 +6,7 @@ const EditorPage = () => (
     <>
         <Presets />
 
-        <main className="colunas">
+        <main className="editor-layout">
           <Editor />
           <ColunaDireita />
         </main>
