@@ -1,8 +1,6 @@
 import { useContext } from 'react'
 
-import Presets from '../features/presets/components/Presets'
-import Editor from '../features/editor/components/Editor'
-import ColunaDireita from '../layouts/ColunaDireita/ColunaDireita'
+import EditorPage from '../features/editor/pages/EditorPage'
 import Notificacao from '../shared/components/Notificacao'
 
 import "./styles/reset.css"
@@ -18,12 +16,7 @@ const App = () => {
     <>
       {notificacao && (<Notificacao texto={notificacao}/>)}
       
-      <Presets />
-
-      <div className="colunas">
-          <Editor />
-          <ColunaDireita />
-      </div>
+      <EditorPage />
     </>
   )
 }
