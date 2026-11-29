@@ -10,16 +10,12 @@
 }
 
 .preset__card {
-    border-radius: 15px;
-    padding: 20px;
+    background-color: #e6e4dd;
+    border-radius: 10px;
+    padding: 10px;
     cursor: pointer;
 }
 
 .preset-card__titulo {
-    color: #fff;
-    margin-bottom: 10px;
-}
-
-.preset-card__descricao {
     color: #fff;
 }

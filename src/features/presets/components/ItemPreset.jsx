@@ -11,7 +11,6 @@ const ItemPreset = ({ tipo, descricao, mensagem, cor }) => {
             onClick={() => handlePreset(mensagem, cor)}
         >
             <h2 className="preset-card__titulo">{tipo}</h2>
-            <p className="preset-card__descricao">{descricao}</p>
         </button>
     )
 }
