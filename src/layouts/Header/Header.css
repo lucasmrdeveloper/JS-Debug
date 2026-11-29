@@ -41,6 +41,7 @@
 }
 
 .header__menu-link {
+    color: #6e6b63;
     cursor: pointer;
     display: flex;
     font-size: 14px;
@@ -50,6 +51,7 @@
 }
 
 .header__menu-link.active {
+    color: #000;
     border-radius: 50px;
     background-color: #f7f6f2;
 }
