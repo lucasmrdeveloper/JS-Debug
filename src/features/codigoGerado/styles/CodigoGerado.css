@@ -37,8 +37,3 @@
     top: -23px;
     white-space: break-spaces;
 }
-
-.codigo__gerado::after {
-    content: "";
-    padding-right: 20px;
-}
