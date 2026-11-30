@@ -2,7 +2,7 @@
 
 .codigo__painel {
     background-color: #1c1c1e;
-    padding: 20px;
+    padding: 30px;
     border-radius: 20px;
     overflow: auto;
     margin-bottom: 20px;
@@ -30,6 +30,7 @@
     line-height: 25px;
     display: flex;
     white-space: break-spaces;
+    margin-bottom: 30px;
 }
 
 .codigo__erro {
