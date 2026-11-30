@@ -3,6 +3,8 @@ body {
     padding: 20px 50px 50px;
     background: #f3f2ee;
     position: relative;
+    max-width: 1200px;
+    margin: 0 auto;
 }
 
 label {
