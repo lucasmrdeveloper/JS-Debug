@@ -7,24 +7,23 @@
 
 .meus-presets__itens {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: repeat(3, 1fr);
     gap: 10px;
 }
 
 .preset-salvo {
     padding: 20px;
-    background-color: #fff;
-    border-radius: 10px;
-    border: 1px solid #e7e4e4;
+    background-color: #EAE8E1;
+    border-radius: 20px;
 }
 
 .preset-salvo__titulo {
-    margin-bottom: 10px;
+    font-size: 18px;
+    margin-bottom: 20px;
 }
 
 .preset-salvo__preview {
-    background-color: #F8FAFC; 
-    border: 1px solid #dedee3;
+    background-color: #f3f2ee; 
     border-radius: 10px;
     display: flex;
     justify-content: center;
