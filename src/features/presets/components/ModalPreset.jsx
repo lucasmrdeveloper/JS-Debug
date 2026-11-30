@@ -46,13 +46,6 @@ const Modal = () => {
                     </button>
                 </div>
             </dialog>
-
-            <button 
-                className="preset-modal__trigger" 
-                onClick={abrir}
-            >
-                Salvar Preset
-            </button>
         </>
     )
 }
