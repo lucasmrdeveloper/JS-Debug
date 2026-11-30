@@ -12,8 +12,6 @@ const CodigoGerado = () => {
     return (
         <div className="codigo">
             <div className="codigo__painel">
-                <BotaoCopiar codigo={codigo}/>
-
                 <code className="codigo__gerado">
                     {codigo}
                 </code>
@@ -23,6 +21,8 @@ const CodigoGerado = () => {
                         Não foi possível copiar. Selecione o código e copie manualmente.
                     </p> 
                 )}
+
+                <BotaoCopiar codigo={codigo}/>
             </div>
         </div>
     )
