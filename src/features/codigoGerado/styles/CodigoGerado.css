@@ -26,7 +26,8 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: 10px 30px 0;
+    padding: 10px 30px;
+    border-bottom: 1px solid #ffffff26
 }
 
 .codigo__titulo {
@@ -34,6 +35,9 @@
 }
 
 .codigo__copiar {
+    color: #a1a1aa;
+    background-color: transparent;
+    padding: 0;
     position: relative;
     width: max-content;
     align-self: end;
