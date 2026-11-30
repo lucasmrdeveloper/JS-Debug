@@ -1,6 +1,6 @@
 import Preview from "../../features/preview/components/Preview"
 import CodigoGerado from "../../features/codigoGerado/components/CodigoGerado"
-import Modal from "../../features/presets/components/Modal"
+import Modal from "../../features/presets/components/ModalPreset"
 
 import "./ColunaDireita.css"
 

@@ -3,7 +3,7 @@ import { useRef, useState } from "react"
 import { useModalToggle } from "../hooks/useModalToggle"
 import { useHandleSalvar } from "../hooks/useHandleSalvar"
 
-import "../styles/Modal.css"
+import "../styles/ModalPreset.css"
 
 const Modal = () => {
     const [erro, setErro] = useState("")
