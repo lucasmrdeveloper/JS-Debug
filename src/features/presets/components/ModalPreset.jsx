@@ -3,6 +3,8 @@ import { useRef, useState } from "react"
 import { useModalToggle } from "../hooks/useModalToggle"
 import { useHandleSalvar } from "../hooks/useHandleSalvar"
 
+import SaveButton from "../../../shared/components/SaveButton"
+
 import "../styles/ModalPreset.css"
 
 const Modal = () => {
@@ -38,14 +40,11 @@ const Modal = () => {
                         Cancelar
                     </button>
 
-                    <button 
-                        className="preset-modal__salvar"
-                        onClick={() => handleSalvar(inputRef, setErro, fechar)}
-                    >
-                        Salvar Preset
-                    </button>
+                    <SaveButton onClick={() => handleSalvar(inputRef, setErro, fechar)}/>
                 </div>
             </dialog>
+
+            <SaveButton onClick={abrir} />
         </>
     )
 }

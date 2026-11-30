@@ -1,7 +1,9 @@
 import AddIcon from "../icons/AddIcon"
 
-const SaveButton = ({ abrir }) => (
-    <button className="preset-modal__trigger" onClick={abrir}>
+import "../styles/SaveButton.css"
+
+const SaveButton = ({ onClick }) => (
+    <button className="save-button" onClick={onClick}>
         <AddIcon />
         Salvar Preset
     </button>
