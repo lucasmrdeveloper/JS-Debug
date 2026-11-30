@@ -13,7 +13,10 @@ const CodigoGerado = () => {
     return (
         <div className="codigo">
             <div className="codigo__painel">
-                <CopyButton codigo={codigo} className="codigo__copiar" />
+                <div className="codigo__header">
+                    <span className="codigo__titulo">Código Gerado</span>
+                    <CopyButton codigo={codigo} className="codigo__copiar" />   
+                </div>
 
                 <code className="codigo__gerado">
                     {codigo}

@@ -23,6 +23,16 @@
     border: 1px solid #dedee3;
 }   
 
+.codigo__header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.codigo__titulo {
+    color: #fff;
+}
+
 .codigo__copiar {
     position: relative;
     width: max-content;
