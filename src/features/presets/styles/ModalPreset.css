@@ -30,5 +30,6 @@
 
 .preset-modal__fechar {
     position: absolute;
-    right: 20PX;
+    top: 20px;
+    right: 20px;
 }
