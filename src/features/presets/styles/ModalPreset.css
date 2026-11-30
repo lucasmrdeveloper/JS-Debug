@@ -6,6 +6,7 @@
     transform: translate(-50%, -50%);
     border-radius: 15px;
     padding: 20px;
+    position: relative;
 }
 
 .preset-modal::backdrop {
@@ -25,13 +26,7 @@
     margin: 10px 0 40px;
 }
 
-.preset-modal__actions {
-    justify-content: right;
-    display: flex;
-    gap: 20px;
-}
-
-.preset-modal__cancelar {
-    border: none;
-    background-color: transparent;
+.preset-modal__fechar {
+    position: absolute;
+    right: 20PX;
 }

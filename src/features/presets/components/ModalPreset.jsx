@@ -5,6 +5,8 @@ import { useHandleSalvar } from "../hooks/useHandleSalvar"
 
 import SaveButton from "../../../shared/components/SaveButton"
 
+import CloseIcon from "../../../shared/icons/CloseIcon"
+
 import "../styles/ModalPreset.css"
 
 const Modal = () => {
@@ -32,16 +34,8 @@ const Modal = () => {
 
                 {erro && <p className="preset-modal__erro">{erro}</p>}
 
-                <div className="preset-modal__actions">
-                    <button 
-                        className="preset-modal__cancelar" 
-                        onClick={fechar}
-                    >
-                        Cancelar
-                    </button>
-
-                    <SaveButton onClick={() => handleSalvar(inputRef, setErro, fechar)}/>
-                </div>
+                <CloseIcon  className="preset-modal__fechar" onClick={fechar} />
+                <SaveButton onClick={() => handleSalvar(inputRef, setErro, fechar)}/>
             </dialog>
 
             <SaveButton onClick={abrir} />
