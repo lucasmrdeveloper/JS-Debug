@@ -1,5 +1,7 @@
 import { useHandleCopiar } from "../hooks/useHandleCopiar"
 
+import CopyIcon from "../icons/CopyIcon"
+
 import "../styles/CopyButton.css"
 
 const CopyButton = ({ codigo }) => {
@@ -10,10 +12,7 @@ const CopyButton = ({ codigo }) => {
             className="botao__copiar" 
             onClick={() => handleCopiar(codigo)}
         >
-            <img 
-                src="/copiar.svg" 
-                alt="ícone de copiar código" 
-            />
+            <CopyIcon />
 
             <span>{copiado ? "Copiado!" : "Copiar"}</span>
         </button>
