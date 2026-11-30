@@ -1,7 +1,4 @@
 .botao__copiar {
-    left: 85%;
-    margin-left: auto;
-    cursor: pointer;
     display: flex;
     align-items: center;
     gap: 5px;
