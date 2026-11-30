@@ -4,7 +4,7 @@ import { useHandleRemoverPreset } from "../hooks/useHandleRemoverPreset"
 import { PresetContext } from "../../../context/PresetContext"
 
 import ConsolePreview from "../../../shared/components/ConsolePreview"
-import BotaoCopiar from "../../../shared/components/BotãoCopiar"
+import CopyButton from "../../../shared/components/CopyButton"
 
 const PresetSalvo = () => {
     const { preset, setPreset } = useContext(PresetContext)
@@ -24,7 +24,7 @@ const PresetSalvo = () => {
                         </div>
 
                         <div className="preset-salvo__actions">
-                            <BotaoCopiar codigo={codigoGerado}/>
+                            <CopyButton codigo={codigoGerado}/>
 
                             <button 
                                 className="preset-salvo__excluir" 

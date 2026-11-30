@@ -1,8 +1,8 @@
 import { useHandleCopiar } from "../hooks/useHandleCopiar"
 
-import "../styles/BotaoCopiar.css"
+import "../styles/CopyButton.css"
 
-const BotaoCopiar = ({ codigo }) => {
+const CopyButton = ({ codigo }) => {
     const { handleCopiar, copiado } = useHandleCopiar()
 
     return (
@@ -20,4 +20,4 @@ const BotaoCopiar = ({ codigo }) => {
     )
 }
 
-export default BotaoCopiar
+export default CopyButton
