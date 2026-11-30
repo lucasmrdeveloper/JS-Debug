@@ -1,16 +1,19 @@
 import { NavLink } from "react-router"
 
+import EditorIcon from "../../shared/icons/EditorIcon"
+import SavedIcon from "../../shared/icons/SavedIcon"
+
 import "./Header.css"
 
 const links = [
     {
         nome: "Editor",
-        icone: "/editor.svg",
+        icone: <EditorIcon />,
         caminho: "/"
     },
     {
         nome: "Meus Presets",
-        icone: "/salvos.svg",
+        icone: <SavedIcon />,
         caminho: "/meus-presets"
     }
 ]
@@ -36,7 +39,7 @@ const Header = () => {
                                 to={caminho}
                                 className="header__menu-link"
                             >
-                                <img src={icone} />
+                                {icone}
 
                                 {nome}
                             </NavLink>
