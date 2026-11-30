@@ -2,11 +2,11 @@ import { useHandleCopiar } from "../hooks/useHandleCopiar"
 
 import CopyIcon from "../icons/CopyIcon"
 
-const CopyButton = ({ codigo }) => {
+const CopyButton = ({ codigo, className }) => {
     const { handleCopiar, copiado } = useHandleCopiar()
 
     return (
-        <button onClick={() => handleCopiar(codigo)}>
+        <button onClick={() => handleCopiar(codigo)} className={className}>
             <CopyIcon />
 
             <span>{copiado ? "Copiado!" : "Copiar"}</span>

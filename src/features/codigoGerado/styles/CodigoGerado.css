@@ -23,6 +23,12 @@
     border: 1px solid #dedee3;
 }   
 
+.codigo__copiar {
+    position: relative;
+    width: max-content;
+    align-self: end;
+}
+
 .codigo__gerado {
     font-family: "JetBrains Mono", monospace;
     font-size: 14px;
