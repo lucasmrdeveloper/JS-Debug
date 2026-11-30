@@ -44,3 +44,7 @@ button {
     font-weight: 600;
     cursor: pointer;
 }
+
+svg {
+    height: 20px;
+}
