@@ -20,7 +20,7 @@ const Modal = () => {
         <>
             <dialog className="preset-modal" ref={dialogRef}>
                 <h2 className="preset-modal__titulo">Salvar Preset</h2>
-                <p className="preset-modal__descricao">Salve o estilo para usar novamente depois.</p>
+                <p className="preset-modal__descricao">Dê um nome a esse estilo para encontrá-lo facilmente. Ele ficará disponível na páginas de Meus Presets.</p>
 
                 <label htmlFor="preset-modal__label">Nome do Preset</label>
                 
@@ -35,7 +35,7 @@ const Modal = () => {
                 {erro && <p className="preset-modal__erro">{erro}</p>}
 
                 <CloseIcon  className="preset-modal__fechar" onClick={fechar} />
-                <SaveButton onClick={() => handleSalvar(inputRef, setErro, fechar)}/>
+                <SaveButton className="preset-modal__salvar" onClick={() => handleSalvar(inputRef, setErro, fechar)}/>
             </dialog>
 
             <SaveButton onClick={abrir} />

@@ -8,6 +8,7 @@
     padding: 20px;
     position: relative;
     outline: none;
+    max-width: 450px;
 }
 
 .preset-modal::backdrop {
@@ -18,6 +19,10 @@
 .preset-modal__titulo {
     font-size: 20px;
     margin-bottom: 10px;
+}
+
+.preset-modal__descricao {
+    margin-bottom: 30px;
 }
 
 .preset-modal__input--erro {
@@ -32,4 +37,8 @@
     position: absolute;
     top: 20px;
     right: 20px;
+}
+
+.preset-modal__salvar {
+    margin-top: 30px;
 }

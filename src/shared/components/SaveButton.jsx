@@ -2,8 +2,8 @@ import AddIcon from "../icons/AddIcon"
 
 import "../styles/SaveButton.css"
 
-const SaveButton = ({ onClick }) => (
-    <button className="save-button" onClick={onClick}>
+const SaveButton = ({ onClick, className }) => (
+    <button className={`save-button ${className}`} onClick={onClick}>
         <AddIcon />
         Salvar Preset
     </button>
