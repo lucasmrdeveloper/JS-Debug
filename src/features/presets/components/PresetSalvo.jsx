@@ -5,6 +5,7 @@ import { PresetContext } from "../../../context/PresetContext"
 
 import ConsolePreview from "../../../shared/components/ConsolePreview"
 import CopyButton from "../../../shared/components/CopyButton"
+import DeleteIcon from "../../../shared/icons/DeleteIcon"
 
 const PresetSalvo = () => {
     const { preset, setPreset } = useContext(PresetContext)
@@ -30,8 +31,8 @@ const PresetSalvo = () => {
                                 className="preset-salvo__excluir" 
                                 onClick={() => handleRemoverPreset(id, setPreset)}
                             >
-                                <img src="/excluir.svg" alt="Ícone de excluir" />
-                                Excluir
+                               <DeleteIcon />
+                               Excluir
                             </button>
                         </div>
                     </div>
