@@ -2,7 +2,6 @@ import { useGerarCodigo } from "../../../shared/hooks/useGerarCodigo"
 import { useHandleCopiar } from "../../../shared/hooks/useHandleCopiar"
 
 import CopyButton from "../../../shared/components/CopyButton"
-import SaveButton from "../../../shared/components/SaveButton"
 
 import "../styles/CodigoGerado.css"
 
@@ -27,10 +26,6 @@ const CodigoGerado = () => {
                         Não foi possível copiar. Selecione o código e copie manualmente.
                     </p> 
                 )}
-
-                <div className="codigo__actions">
-                    <SaveButton />
-                </div>
             </div>
         </div>
     )

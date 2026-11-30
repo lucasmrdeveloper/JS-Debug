@@ -52,8 +52,3 @@
 .codigo__erro {
     color: #fff;
 }
-
-.codigo__actions {
-    display: flex;
-    justify-content: space-between;
-}
