@@ -2,6 +2,7 @@ import { useGerarCodigo } from "../../../shared/hooks/useGerarCodigo"
 import { useHandleCopiar } from "../../../shared/hooks/useHandleCopiar"
 
 import CopyButton from "../../../shared/components/CopyButton"
+import SaveButton from "../../../shared/components/SaveButton"
 
 import "../styles/CodigoGerado.css"
 
@@ -22,7 +23,10 @@ const CodigoGerado = () => {
                     </p> 
                 )}
 
-                <CopyButton codigo={codigo}/>
+                <div className="codigo__actions">
+                    <CopyButton codigo={codigo}/>
+                    <SaveButton />
+                </div>
             </div>
         </div>
     )
