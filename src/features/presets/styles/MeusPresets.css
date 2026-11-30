@@ -1,6 +1,5 @@
 .meus-presets {
     display: flex;
-    gap: 20px;
     flex-direction: column;
     margin: 0 auto;
 }
@@ -8,7 +7,15 @@
 .meus-presets__itens {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 10px;
+    gap: 20px;
+}
+
+.meus-presets__titulo {
+    margin-bottom: 7px;
+}
+
+.meus-presets__descricao {
+    margin-bottom: 30px;
 }
 
 .preset-salvo {
