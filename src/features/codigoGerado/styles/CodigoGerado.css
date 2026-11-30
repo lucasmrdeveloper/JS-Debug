@@ -33,7 +33,5 @@
     color: #fff;
     line-height: 25px;
     display: flex;
-    position: relative;
-    top: -23px;
     white-space: break-spaces;
 }
