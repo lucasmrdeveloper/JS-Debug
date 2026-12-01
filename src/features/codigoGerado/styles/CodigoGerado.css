@@ -1,6 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap');
 
 .codigo__painel {
+    font-family: "JetBrains Mono", monospace;
     background-color: #1c1c1e;
     border-radius: 20px;
     overflow: auto;
@@ -31,7 +32,10 @@
 }
 
 .codigo__titulo {
-    color: #fff;
+    font-family: "JetBrains Mono", monospace;
+    font-size: 14px;
+    color: #a1a1a1;
+    text-transform: uppercase;
 }
 
 .codigo__copiar {
