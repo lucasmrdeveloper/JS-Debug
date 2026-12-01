@@ -12,7 +12,7 @@ export const presetsIniciais = [
         cor: "#ffcc02"
     },
     {
-        id: "apipost",
+        id: "api-get",
         tipo: "API - GET",
         mensagem: "GET: Buscando dados da API",
         cor: "#0078D7"

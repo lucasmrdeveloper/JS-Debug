@@ -13,6 +13,7 @@ const Presets = () => {
                 {presetsIniciais.map(({ id, tipo, mensagem, cor }) =>
                     <ItemPreset
                         key={id}
+                        id={id}
                         tipo={tipo}
                         mensagem={mensagem}
                         cor={cor}

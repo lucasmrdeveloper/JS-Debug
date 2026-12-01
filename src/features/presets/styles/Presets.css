@@ -24,6 +24,26 @@
     cursor: pointer;
 }
 
+.preset__card--evento {
+    background-color: #fca311;
+}
+
+.preset__card--decisao {
+    background-color: #ffcc02;
+}
+
+.preset__card--api-get {
+    background-color: #0078D7;
+}
+
+.preset__card--sucesso {
+    background-color: #16A34A;
+}
+
+.preset__card--erro {
+    background-color: #DC2626;
+}
+
 .preset-card__titulo {
     color: #fff;
     font-weight: 600;
