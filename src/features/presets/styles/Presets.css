@@ -2,13 +2,26 @@
     margin: 0 auto 80px;
 }
 
+.presets__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
 .presets__titulo {
     font-weight: 700;
-    margin-bottom: 10px;
     letter-spacing: 1px;
     font-size: 14px;
     color: #837f76;
     text-transform: uppercase;
+}
+
+.presets__restore {
+    background-color: transparent;
+    padding: 0;
+    color: #837f76;
+    gap: 3px;
 }
 
 .presets__itens {
