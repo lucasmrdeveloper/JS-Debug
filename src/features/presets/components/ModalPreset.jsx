@@ -19,10 +19,10 @@ const Modal = () => {
     return (
         <>
             <dialog className="preset-modal" ref={dialogRef}>
-                <h2 className="preset-modal__titulo">Salvar Preset</h2>
-                <p className="preset-modal__descricao">Dê um nome a esse estilo para encontrá-lo facilmente. Ele ficará disponível na páginas de Meus Presets.</p>
+                <h2 className="preset-modal__titulo">Salvar Log</h2>
+                <p className="preset-modal__descricao">Dê um nome a esse estilo para encontrá-lo facilmente. Ele ficará disponível em Meus Logs.</p>
 
-                <label htmlFor="preset-modal__label">Nome do Preset</label>
+                <label htmlFor="preset-modal__label">Nome do log</label>
                 
                 <input 
                     type="text" 

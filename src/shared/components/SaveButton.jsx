@@ -5,7 +5,7 @@ import "../styles/SaveButton.css"
 const SaveButton = ({ onClick, className }) => (
     <button className={`save-button ${className}`} onClick={onClick}>
         <AddIcon />
-        Salvar Preset
+        Salvar log
     </button>
 )
 

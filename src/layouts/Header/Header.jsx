@@ -13,9 +13,9 @@ const links = [
         caminho: "/"
     },
     {
-        nome: "Meus Presets",
+        nome: "Meus Logs",
         icone: <SavedIcon />,
-        caminho: "/meus-presets"
+        caminho: "/meus-logs"
     }
 ]
 

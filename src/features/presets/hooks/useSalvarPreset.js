@@ -22,6 +22,6 @@ export const useSalvarPreset = () => {
         }
 
         setPreset(preset => [...preset, novoPreset])
-        notificar("Preset salvo com sucesso!")
+        notificar("Log salvo com sucesso!")
     }
 }

@@ -9,7 +9,7 @@ export const router = createBrowserRouter([
     element: <LayoutPrincipal />,
     children: [
       { index: true, element: <App /> },
-      { path: "meus-presets", element: <MeusPresets/> },
+      { path: "meus-logs", element: <MeusPresets/> },
     ],
   },
 ])

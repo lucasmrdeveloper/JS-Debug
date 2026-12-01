@@ -8,6 +8,6 @@ export const useHandleRemoverPreset = () => {
             presetsAtuais.filter(preset => preset.id !== id)
         )
 
-        notificar("Preset removido!")
+        notificar("Log removido!")
     }
 }
