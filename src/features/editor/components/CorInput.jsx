@@ -12,6 +12,7 @@ const CorInput = ({ label, id, value }) => {
             <div className="editor-cor__box">
                 <input 
                     type="color"  
+                    id={id}
                     value={value}
                     onChange={handleChange}
                 />
