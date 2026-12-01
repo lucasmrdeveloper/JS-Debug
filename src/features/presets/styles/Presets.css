@@ -2,6 +2,15 @@
     margin: 0 auto 80px;
 }
 
+.presets__titulo {
+    font-weight: 700;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+    font-size: 14px;
+    color: #837f76;
+    text-transform: uppercase;
+}
+
 .presets__itens {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
