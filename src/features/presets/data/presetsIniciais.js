@@ -1,5 +1,5 @@
 export const presetsIniciais = [
-      {
+    {
         id: "evento",
         tipo: "Evento",
         mensagem: "Evento: Handler acionado",
