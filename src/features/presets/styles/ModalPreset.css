@@ -22,6 +22,7 @@
 }
 
 .preset-modal__descricao {
+    line-height: 1.7;
     margin-bottom: 30px;
 }
 
