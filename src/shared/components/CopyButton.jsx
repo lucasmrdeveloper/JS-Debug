@@ -9,7 +9,7 @@ const CopyButton = ({ codigo, className }) => {
 
     return (
         <button onClick={() => handleCopiar(codigo)} className={`copy-button ${className ?? ""}`}>
-            <CopyIcon stroke="#a1a1aa" />
+            <CopyIcon />
 
             <span>{copiado ? "Copiado!" : "Copiar"}</span>
         </button>
