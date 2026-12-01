@@ -20,7 +20,9 @@ const Editor = () => {
                 id="mensagem"
                 value={estado.mensagem}
             />
-        
+
+            <hr />
+
             <BoxInputs>
                 <CorInput 
                     label="Cor do Texto"
@@ -34,6 +36,8 @@ const Editor = () => {
                     value={estado.corFundo}
                 />
             </BoxInputs>
+
+            <hr />
 
             <BoxInputs>
                 <TextoInput
@@ -49,11 +53,15 @@ const Editor = () => {
                 />
             </BoxInputs>
 
+            <hr />
+
             <TextoInput
                 label="Espaçamento"
                 id="espacamento"
                 value={estado.espacamento}
             />
+
+            <hr />
       
             <BoxInputs>
                 <TextoInput
