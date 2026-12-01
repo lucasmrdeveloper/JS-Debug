@@ -13,8 +13,6 @@ const Editor = () => {
     
     return (
         <div className="editor">
-            <h2 className="editor__titulo">Personalizar Estilo</h2>
-
             <TextoInput
                 label="Mensagem"
                 id="mensagem"
