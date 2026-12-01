@@ -9,6 +9,7 @@
 }
 
 .preview__janela {
+    font-family: "JetBrains Mono", monospace;
     font-size: 14px;
     background-color: #F8FAFC;
     border-bottom: 1px solid #e7e4e4;
