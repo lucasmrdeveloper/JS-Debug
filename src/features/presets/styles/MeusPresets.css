@@ -46,6 +46,10 @@
     margin-top: 30px;
 }
 
+.preset-salvo__actions svg {
+    stroke: #000;
+}
+
 .preset-salvo__excluir {
     background: transparent;
     display: flex;
