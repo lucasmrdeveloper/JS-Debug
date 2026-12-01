@@ -1,20 +1,32 @@
 export const presetsIniciais = [
+      {
+        id: "evento",
+        tipo: "Evento",
+        mensagem: "Evento: Handler acionado",
+        cor: "#fca311"
+    },
+    {
+        id: "decisao",
+        tipo: "Decisão",
+        mensagem: "Decisão: Entrou no if",
+        cor: "#ffcc02"
+    },
+    {
+        id: "apipost",
+        tipo: "API - GET",
+        mensagem: "GET: Buscando dados da API",
+        cor: "#0078D7"
+    },
     {
         id: "sucesso",
         tipo: "Sucesso",
-        mensagem: "Sucesso: Código rodou",
+        mensagem: "Sucesso: Operação concluída com sucesso",
         cor: "#16A34A"
     },
     {
         id: "erro",
         tipo: "Erro",
-        mensagem: "Erro:",
+        mensagem: "Erro: Algo não saiu como esperado",
         cor: "#DC2626"
     },
-    {
-        id: "api",
-        tipo: "API",
-        mensagem: "API:",
-        cor: "#0078D7"
-    }
 ]
