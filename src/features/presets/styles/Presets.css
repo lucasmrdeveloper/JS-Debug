@@ -49,6 +49,10 @@
     background-color: #0078D7;
 }
 
+.preset__card--api-post {
+    background-color: #06B6D4;
+}
+
 .preset__card--sucesso {
     background-color: #16A34A;
 }

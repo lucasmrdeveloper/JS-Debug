@@ -18,6 +18,12 @@ export const presetsIniciais = [
         cor: "#0078D7"
     },
     {
+        id: "api-post",
+        tipo: "API - POST",
+        mensagem: "POST: Criando dados da API",
+        cor: "#06B6D4"
+    },
+    {
         id: "sucesso",
         tipo: "Sucesso",
         mensagem: "Sucesso: Operação concluída com sucesso",
