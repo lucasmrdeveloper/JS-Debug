@@ -9,7 +9,7 @@ export const presetsIniciais = [
         id: "decisao",
         tipo: "Decisão",
         mensagem: "Decisão: Entrou no if",
-        cor: "#ffcc02"
+        cor: "#808080"
     },
     {
         id: "api-get",
