@@ -2,6 +2,24 @@
     display: flex;
     flex-direction: column;
     margin: 0 auto;
+    position: relative;
+}
+
+.meus-presets__estado-vazio {
+    border-radius: 20px;
+    padding: 40px;
+    background-color: #fAfAf8;
+    position: absolute;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.meus-presets__estado-vazio-titulo {
+    font-weight: 600;
 }
 
 .meus-presets__itens {
