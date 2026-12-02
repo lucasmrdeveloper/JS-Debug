@@ -7,7 +7,7 @@ export const useHandleSalvar = () => {
         const nomePreset = inputRef.current.value.trim()
 
         if (!nomePreset) {
-            setErro("O campo está vazio, digite um nome para o preset.")
+            setErro("O campo está vazio, digite um nome para o log.")
             return
         }
     
