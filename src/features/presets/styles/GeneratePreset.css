@@ -8,12 +8,15 @@
     background-color: #fAfAf8;
     border: none;
     border-radius: 20px;
-    padding: 10px 30px;
+    padding: 15px 30px;
     width: 100%;
     resize: none;
     outline: none;
+    box-shadow: 2px 4px 12px #e5e5e5;
 }
 
 .generate-preset-form__button {
-    align-self: flex-start;
+    background-color: #1c1c1e;
+    color: #fff;
+    min-width: max-content;
 }
