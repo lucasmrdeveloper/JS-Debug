@@ -1,0 +1,19 @@
+.generate-preset-form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.generate-preset-form__input {
+    background-color: #fAfAf8;
+    border: none;
+    border-radius: 20px;
+    padding: 10px;
+    width: 100%;
+    resize: none;
+    outline: none;
+}
+
+.generate-preset-form__button {
+    align-self: flex-start;
+}
