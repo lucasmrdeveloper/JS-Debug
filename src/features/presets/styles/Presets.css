@@ -11,10 +11,8 @@
 
 .presets__titulo {
     font-weight: 700;
-    letter-spacing: 1px;
-    font-size: 14px;
+    font-size: 16px;
     color: #837f76;
-    text-transform: uppercase;
 }
 
 .presets__restore {

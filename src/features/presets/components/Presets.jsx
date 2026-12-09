@@ -13,7 +13,7 @@ const Presets = () => {
     return (
         <div className="presets">
             <div className="presets__header">
-                <h2 className="presets__titulo">Logs Padrão</h2>
+                <h2 className="presets__titulo">Use um modelo de log ou crie um do zero.</h2>
 
                 <button 
                     className="presets__restore"
