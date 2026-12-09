@@ -8,7 +8,7 @@ const Intro = () => (
             </h2>
         </div>
         <p className="intro__description">
-            Acompanhe o fluxo do seu código usando console.log personalizados.
+            Acompanhe o fluxo do seu código usando mensagens estilizadas no console.log.
         </p>
     </section>
 )
