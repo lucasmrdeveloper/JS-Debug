@@ -20,3 +20,13 @@
     color: #fff;
     min-width: max-content;
 }
+
+@media (max-width: 480px) {
+    .generate-preset-form {
+        flex-direction: column;
+    }
+
+    .generate-preset-form__button {
+        justify-content: center;
+    }
+}
