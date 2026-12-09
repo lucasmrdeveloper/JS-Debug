@@ -1,0 +1,36 @@
+import { useHandlePreset } from "../hooks/useHandlePreset"
+import { useNotificacao } from "../../../shared/hooks/useNotificacao"
+
+export const useHandlePresetGenerate = (description) => {
+    const handlePreset = useHandlePreset()
+    const notificar = useNotificacao()
+
+    return async (e) => {
+        e.preventDefault()
+
+        const cleanDescription = description.trim()
+
+        if (cleanDescription.length < 5) {
+            notificar("Descreva o log que você precisa, com pelo menos 5 caracteres.")
+            
+            return
+        }
+
+        try {
+            const presetResponse = await fetch("/api/presets/generate", {
+                method: "POST",
+                headers: {
+                    "Content-Type" : "application/json",
+                },
+                body: JSON.stringify({ description:  cleanDescription })
+            })
+
+            const { mensagem, corFundo } = await presetResponse.json()
+
+            handlePreset(mensagem, corFundo)
+        }
+        catch {
+            notificar("Houve um erro ao gerar o log.")
+        } 
+    }
+}
