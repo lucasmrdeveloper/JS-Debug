@@ -1,4 +1,5 @@
 import { useContext } from "react"
+import { useRestorePreset } from "../../presets/hooks/useRestorePreset"
 
 import { EstadoContext } from "../../../context/EstadoContext"
 
@@ -6,13 +7,25 @@ import TextoInput from "./TextoInput"
 import CorInput from "./CorInput"
 import BoxInputs from "./BoxInputs"
 
+import RestoreIcon from "../../../shared/icons/RestoreIcon"
+
 import "../styles/Editor.css"
 
 const Editor = () => {
     const { estado } = useContext(EstadoContext)
+    const handleRestore = useRestorePreset()
     
     return (
         <div className="editor">
+            <button 
+                    className="editor__restore"
+                    type="button"
+                    onClick={() => handleRestore()}
+                >
+                    <RestoreIcon/>
+                    Restaurar
+            </button>
+
             <TextoInput
                 label="Mensagem"
                 id="mensagem"
