@@ -12,6 +12,7 @@ export const useHandleSalvar = () => {
         }
     
         salvarPreset(nomePreset)
+        inputRef.current.value = ""
         fechar()
     }
 }
