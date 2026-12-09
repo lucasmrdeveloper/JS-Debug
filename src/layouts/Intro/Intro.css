@@ -4,26 +4,6 @@
     margin: 0 auto 50px;
 }
 
-.intro__label {
-    align-items: center;
-    color: #72716a;
-    display: flex;
-    font-size: 11px;
-    font-weight: 700;
-    letter-spacing: 0.1em;
-    margin: 0 0 12px;
-    text-transform: uppercase;
-}
-
-.intro__label::before {
-    background-color: #171717;
-    border-radius: 50%;
-    content: "";
-    height: 7px;
-    margin-right: 8px;
-    width: 7px;
-}
-
 .intro__title {
     font-size: 2rem;
     font-weight: 300;
