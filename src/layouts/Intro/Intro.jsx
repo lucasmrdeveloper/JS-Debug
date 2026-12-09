@@ -5,11 +5,11 @@ const Intro = () => (
         <div className="intro__content">
             <p className="intro__label">Seus logs, do seu jeito</p>
             <h2 className="intro__title">
-                Depure seu código com mais clareza.
+                Entenda o seu código com <span className="intro__highlight">mais clareza.</span>
             </h2>
         </div>
         <p className="intro__description">
-            Personalize console.logs, confira o preview em tempo real e copie o código pronto para usar.
+            Acompanhe o fluxo do seu código usando console.log personalizados.
         </p>
     </section>
 )

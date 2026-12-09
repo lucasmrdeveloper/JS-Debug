@@ -26,7 +26,13 @@
 
 .intro__title {
     font-size: 2rem;
+    font-weight: 300;
     letter-spacing: -0.04em;
+}
+
+.intro__highlight {
+    font-weight: 800;
+    margin-left: 5px;
 }
 
 .intro__description {
