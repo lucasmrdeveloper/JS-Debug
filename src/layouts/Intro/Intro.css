@@ -20,32 +20,3 @@
     font-size: 15px;
     line-height: 1.7;
 }
-
-@media (max-width: 768px) {
-    .intro {
-        gap: 18px;
-        grid-template-columns: 1fr;
-        padding: 24px;
-    }
-
-    .intro__title {
-        font-size: 30px;
-    }
-
-    .intro__description {
-        border-left: 0;
-        border-top: 1px solid #dedbd2;
-        max-width: 620px;
-        padding: 16px 0 0;
-    }
-}
-
-@media (max-width: 480px) {
-    .intro {
-        padding: 22px 18px;
-    }
-
-    .intro__title {
-        font-size: 26px;
-    }
-}
