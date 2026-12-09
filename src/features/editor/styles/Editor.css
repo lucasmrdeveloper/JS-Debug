@@ -22,3 +22,9 @@
 .editor hr {
     border-color: #e7e4e436;
 }
+
+@media (max-width: 1024px) {
+    .editor {
+        max-width: 500px;
+    }
+}
