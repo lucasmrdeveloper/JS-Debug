@@ -6,7 +6,7 @@
     transform: translate(-50%, -50%);
     border-radius: 15px;
     padding: 30px;
-    position: relative;
+    position: fixed;
     outline: none;
     max-width: 450px;
 }
