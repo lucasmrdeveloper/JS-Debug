@@ -38,8 +38,9 @@
 
 .preset-salvo {
     padding: 20px;
-    background-color: #EAE8E1;
+    background-color: #fAfAf8;
     border-radius: 20px;
+    box-shadow: 2px 4px 12px #e5e5e5;
 }
 
 .preset-salvo__titulo {
