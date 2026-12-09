@@ -25,6 +25,10 @@ export const useHandlePresetGenerate = (description) => {
                 body: JSON.stringify({ description:  cleanDescription })
             })
 
+            if (!presetResponse.ok) {
+                throw new Error(`Falha na API: ${presetResponse.status}`)
+            }
+            
             const { mensagem, corFundo } = await presetResponse.json()
 
             handlePreset(mensagem, corFundo)

@@ -16,6 +16,8 @@ export default async (req, res) => {
         
         return res.status(200).json(preset)
     } catch (error) {
+        console.error("Erro ao gerar preset:", error)
+        
         return res.status(502).json({
             message: "Não foi possível gerar o preset.",
         })
