@@ -80,3 +80,15 @@
     width: 20px;
     fill: #5d3c3c;
 }
+
+@media (max-width: 1024px) {
+    .meus-presets__itens {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 480px) {
+    .meus-presets__itens {
+        grid-template-columns: repeat(1, minmax(0, 1fr));
+    }
+}
