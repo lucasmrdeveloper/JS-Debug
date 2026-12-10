@@ -1,4 +1,4 @@
-import EditorPage from '../features/editor/pages/EditorPage'
+import EditorPage from '../pages/EditorPage'
 
 import "./styles/reset.css"
 import "./styles/base.css"

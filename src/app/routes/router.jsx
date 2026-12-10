@@ -2,7 +2,7 @@ import { createBrowserRouter } from "react-router"
 
 import LayoutPrincipal from "../../layouts/LayoutPrincipal/LayoutPrincipal"
 import App from "../App"
-import MeusPresets from "../../features/presets/pages/MeusPresets"
+import MeusPresets from "../../pages/MeusPresets"
 
 export const router = createBrowserRouter([
   {

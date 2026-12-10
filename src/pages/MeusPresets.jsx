@@ -1,6 +1,6 @@
-import PresetSalvo from "../components/PresetSalvo"
+import PresetSalvo from "../features/presets/components/PresetSalvo"
 
-import "../styles/MeusPresets.css"
+import "../features/presets/styles/MeusPresets.css"
 
 const MeusPresets = () => {
     return (
