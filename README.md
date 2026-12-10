@@ -3,8 +3,8 @@ Uma aplicação para criar console.log personalizados de forma visual, facilitan
 
 <br>
 
-![JS Debug](/src/assets/JS-Debug.png)
-[Link para acesso](https://js-debug.vercel.app/)
+![JS Debug](public/jsdebug.png)
+[Link para acesso](https://jsdebug.vercel.app/)
 
 
 ## 📌 Sobre o Projeto
