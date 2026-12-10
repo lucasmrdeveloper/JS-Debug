@@ -21,6 +21,11 @@
     min-width: max-content;
 }
 
+.generate-preset-form__button:disabled {
+    background-color: #a3a1a1;
+    cursor: not-allowed;
+}
+
 @media (max-width: 480px) {
     .generate-preset-form {
         flex-direction: column;

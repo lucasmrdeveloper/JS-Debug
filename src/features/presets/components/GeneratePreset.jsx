@@ -5,10 +5,10 @@ import "../styles/GeneratePreset.css"
 
 const GeneratePresetForm = () => {
     const [description, setDescription] = useState("")
-    const handleGeneratePreset = useHandlePresetGenerate(description)
+    const {isGeneratingLog, handleGenerate} = useHandlePresetGenerate(description)
 
     return (
-        <form className="generate-preset-form" onSubmit={handleGeneratePreset}>
+        <form className="generate-preset-form" onSubmit={(e) => handleGenerate(e)}>
             <input
                 type="text"
                 placeholder="Descreva o log que você precisa"
@@ -18,8 +18,9 @@ const GeneratePresetForm = () => {
             <button
                 className="generate-preset-form__button"
                 type="submit"
+                disabled={isGeneratingLog}
             >
-                Gerar com IA
+                {isGeneratingLog ? "Gerando log..." : "Gerar com IA"}
             </button>
         </form>
     )

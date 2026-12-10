@@ -1,21 +1,25 @@
+import { useState } from "react"
 import { useHandlePreset } from "../hooks/useHandlePreset"
 import { useNotificacao } from "../../../shared/hooks/useNotificacao"
 
 export const useHandlePresetGenerate = (description) => {
+    const [isGeneratingLog, setIsGeneratingLog] = useState(false)
     const handlePreset = useHandlePreset()
     const notificar = useNotificacao()
 
-    return async (e) => {
+    const handleGenerate = async (e) => {
         e.preventDefault()
-
+        
         const cleanDescription = description.trim()
-
+        
         if (cleanDescription.length < 5) {
             notificar("Descreva o log que você precisa, com pelo menos 5 caracteres.")
             
             return
         }
-
+        
+        setIsGeneratingLog(true)
+    
         try {
             const presetResponse = await fetch("/api/presets/generate", {
                 method: "POST",
@@ -24,17 +28,22 @@ export const useHandlePresetGenerate = (description) => {
                 },
                 body: JSON.stringify({ description:  cleanDescription })
             })
-
+    
             if (!presetResponse.ok) {
                 throw new Error(`Falha na API: ${presetResponse.status}`)
             }
             
             const { mensagem, corFundo } = await presetResponse.json()
-
+    
             handlePreset(mensagem, corFundo)
         }
         catch {
             notificar("Houve um erro ao gerar o log.")
         } 
+        finally {
+            setIsGeneratingLog(false)
+        }
     }
+
+    return { handleGenerate, isGeneratingLog }
 }
