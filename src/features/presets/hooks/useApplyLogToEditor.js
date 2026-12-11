@@ -2,7 +2,7 @@ import { useContext } from "react"
 
 import { EditorContext } from "../../../context/EditorContext"
 
-export const useHandlePreset = () => {
+export const useApplyLogToEditor = () => {
     const { setEditorConfig } = useContext(EditorContext)
 
     return (mensagem, cor) => {

@@ -1,10 +1,10 @@
 import { useState } from "react"
-import { useHandlePreset } from "../../presets/hooks/useHandlePreset"
+import { useApplyLogToEditor } from "../../presets/hooks/useApplyLogToEditor"
 import { useNotificacao } from "../../../shared/hooks/useNotificacao"
 
 export const useHandlePresetGenerate = (description) => {
     const [isGeneratingLog, setIsGeneratingLog] = useState(false)
-    const handlePreset = useHandlePreset()
+    const applyLogToEditor = useApplyLogToEditor()
     const notificar = useNotificacao()
 
     const handleGenerate = async (e) => {
@@ -35,7 +35,7 @@ export const useHandlePresetGenerate = (description) => {
             
             const { mensagem, corFundo } = await presetResponse.json()
     
-            handlePreset(mensagem, corFundo)
+            applyLogToEditor(mensagem, corFundo)
         }
         catch {
             notificar("Houve um erro ao gerar o log.")

@@ -1,13 +1,13 @@
-import { useHandlePreset } from "../hooks/useHandlePreset"
+import { useApplyLogToEditor } from "../hooks/useApplyLogToEditor"
 
 const LogTemplateItem = ({ id, type, message, color }) => {
-    const handlePreset = useHandlePreset()
+    const applyLogToEditor = useApplyLogToEditor()
 
     return (
         <button
             type="button"
             className={`preset__card preset__card--${id}`}
-            onClick={() => handlePreset(message, color)}
+            onClick={() => applyLogToEditor(message, color)}
         >
             <h2 className="preset-card__titulo">{type}</h2>
         </button>
