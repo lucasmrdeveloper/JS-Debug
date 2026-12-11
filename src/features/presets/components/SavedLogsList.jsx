@@ -7,7 +7,7 @@ import ConsolePreview from "../../../shared/components/ConsolePreview"
 import CopyButton from "../../../shared/components/CopyButton"
 import DeleteIcon from "../../../shared/icons/DeleteIcon"
 
-const PresetSalvo = () => {
+const SavedLogsList = () => {
     const { savedLogs, setSavedLogs } = useContext(SavedLogsContext)
     const handleRemoverPreset = useHandleRemoverPreset()
 
@@ -53,4 +53,4 @@ const PresetSalvo = () => {
    )
 } 
 
-export default PresetSalvo
+export default SavedLogsList
