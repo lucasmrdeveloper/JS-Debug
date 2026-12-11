@@ -3,25 +3,25 @@ import { EditorContext } from "../../context/EditorContext"
 
 export const useConsolePreviewData = (item) => {
     const { editorConfig } = useContext(EditorContext)
-    const dados = item ?? editorConfig
+    const previewData = item ?? editorConfig
 
-    if (!dados) return null
+    if (!previewData) return null
 
     return {
-        message: dados.message,
+        message: previewData.message,
 
         styles : {
             conteudo: {
-                padding: dados.padding,
-                backgroundColor: dados.backgroundColor,
-                borderRadius: dados.borderRadius,
-                border: dados.borderStyle
+                padding: previewData.padding,
+                backgroundColor: previewData.backgroundColor,
+                borderRadius: previewData.borderRadius,
+                border: previewData.borderStyle
             },
 
             texto: {
-                color: dados.textColor,
-                fontSize: dados.fontSize,
-                fontWeight: dados.fontWeight
+                color: previewData.textColor,
+                fontSize: previewData.fontSize,
+                fontWeight: previewData.fontWeight
             }
         }
     }
