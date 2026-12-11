@@ -1,6 +1,6 @@
 import { useState, useEffect, createContext } from "react"
 
-import { loadSavedLogs, saveLogs } from "../features/presets/services/presetStorage"
+import { loadSavedLogs, saveLogs } from "../features/savedLogs/services/presetStorage"
 
 export const SavedLogsContext = createContext()
 
