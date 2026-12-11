@@ -28,8 +28,8 @@ const Editor = () => {
 
             <TextoInput
                 label="Mensagem"
-                id="mensagem"
-                value={estado.mensagem}
+                id="message"
+                value={estado.message}
             />
 
             <hr />
@@ -37,14 +37,14 @@ const Editor = () => {
             <BoxInputs>
                 <CorInput 
                     label="Cor do Texto"
-                    id="corTexto"
-                    value={estado.corTexto}
+                    id="textColor"
+                    value={estado.textColor}
                 />
 
                 <CorInput 
                     label="Cor do Fundo"
-                    id="corFundo"
-                    value={estado.corFundo}
+                    id="backgroundColor"
+                    value={estado.backgroundColor}
                 />
             </BoxInputs>
 
@@ -53,14 +53,14 @@ const Editor = () => {
             <BoxInputs>
                 <TextoInput
                     label="Tamanho da fonte"
-                    id="tamanhoFonte"
-                    value={estado.tamanhoFonte}
+                    id="fontSize"
+                    value={estado.fontSize}
                 />
 
                 <TextoInput
                     label="Peso da fonte"
-                    id="pesoFonte"
-                    value={estado.pesoFonte}
+                    id="fontWeight"
+                    value={estado.fontWeight}
                 />
             </BoxInputs>
 
@@ -68,8 +68,8 @@ const Editor = () => {
 
             <TextoInput
                 label="Espaçamento"
-                id="espacamento"
-                value={estado.espacamento}
+                id="padding"
+                value={estado.padding}
             />
 
             <hr />
@@ -77,14 +77,14 @@ const Editor = () => {
             <BoxInputs>
                 <TextoInput
                     label="Raio da Borda"
-                    id="raioBorda"
-                    value={estado.raioBorda}
+                    id="borderRadius"
+                    value={estado.borderRadius}
                 />
 
                 <TextoInput
                     label="Borda"
-                    id="borda"
-                    value={estado.borda}
+                    id="borderStyle"
+                    value={estado.borderStyle}
                 />
             </BoxInputs>
         </div>

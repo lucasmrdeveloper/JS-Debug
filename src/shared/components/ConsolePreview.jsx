@@ -7,7 +7,7 @@ const ConsolePreview  = ({ item }) => {
     
     return (
         <div className="preview__console" style={preview.styles.conteudo}>
-            <p style={preview.styles.texto}>{preview.mensagem}</p>
+            <p style={preview.styles.texto}>{preview.message}</p>
         </div> 
     )
 }

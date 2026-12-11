@@ -1,10 +1,10 @@
 import { useState, createContext } from 'react'
-import { estadoInicial } from '../features/editor/data/estadoInicial'
+import { initialEditorConfig } from '../features/editor/data/initialEditorConfig'
 
 export const EstadoContext = createContext(null)
 
 export const EstadoProvider = ({ children }) => {
-    const [estado, setEstado] = useState(estadoInicial)
+    const [estado, setEstado] = useState(initialEditorConfig)
 
     return (
         <EstadoContext.Provider value={{ estado, setEstado }}>

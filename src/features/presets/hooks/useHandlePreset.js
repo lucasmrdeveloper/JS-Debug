@@ -8,8 +8,8 @@ export const useHandlePreset = () => {
     return (mensagem, cor) => {
         setEstado(anterior => ({
             ...anterior,
-            mensagem: mensagem,
-            corFundo: cor
+            message: mensagem,
+            backgroundColor: cor
         }))
     }
 }
