@@ -18,6 +18,7 @@
 .generate-preset-form__button {
     background-color: #1c1c1e;
     color: #fff;
+    font-size: 16px;
     min-width: max-content;
 }
 
