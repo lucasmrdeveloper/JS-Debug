@@ -3,9 +3,9 @@ import { useHandleCopiar } from "../../../shared/hooks/useHandleCopiar"
 
 import CopyButton from "../../../shared/components/CopyButton"
 
-import "../styles/CodigoGerado.css"
+import "../styles/GeneratedCode.css"
 
-const CodigoGerado = () => {
+const GeneratedCode = () => {
     const codigo = useGerarCodigo()
     const { erro } = useHandleCopiar()
 
@@ -31,5 +31,5 @@ const CodigoGerado = () => {
     )
 }
 
-export default CodigoGerado
+export default GeneratedCode
 
