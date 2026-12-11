@@ -1,4 +1,4 @@
-.notificacao {
+.notification {
     background-color: #1c1c1e;
     border-radius: 10px;
     padding: 15px;
@@ -11,6 +11,6 @@
     transform: translate(-50%, -50%);
 }
 
-.notificacao p {
+.notification p {
     color: #fff !important;
 }
