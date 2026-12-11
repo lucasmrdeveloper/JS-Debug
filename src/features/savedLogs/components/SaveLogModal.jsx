@@ -7,9 +7,9 @@ import SaveButton from "../../../shared/components/SaveButton"
 
 import CloseIcon from "../../../shared/icons/CloseIcon"
 
-import "../styles/ModalPreset.css"
+import "../styles/SaveLogModal.css"
 
-const Modal = () => {
+const SaveLogModal = () => {
     const [error, setError] = useState("")
     const logNameInputRef = useRef(null)
 
@@ -43,4 +43,4 @@ const Modal = () => {
     )
 }
 
-export default Modal
+export default SaveLogModal
