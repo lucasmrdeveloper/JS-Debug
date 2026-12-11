@@ -1,19 +1,19 @@
 import { useContext } from "react"
 import { useHandleRemoverPreset } from "../hooks/useHandleRemoverPreset"
 
-import { PresetContext } from "../../../context/PresetContext"
+import { SavedLogsContext } from "../../../context/SavedLogsContext"
 
 import ConsolePreview from "../../../shared/components/ConsolePreview"
 import CopyButton from "../../../shared/components/CopyButton"
 import DeleteIcon from "../../../shared/icons/DeleteIcon"
 
 const PresetSalvo = () => {
-    const { preset, setPreset } = useContext(PresetContext)
+    const { savedLogs, setSavedLogs } = useContext(SavedLogsContext)
     const handleRemoverPreset = useHandleRemoverPreset()
 
     return (
         <div className="meus-presets__itens">
-            {preset.length === 0 ? (
+            {savedLogs.length === 0 ? (
                 <div className="meus-presets__estado-vazio">
                     <h3 className="meus-presets__estado-vazio-titulo">
                         Nenhum log foi salvo ainda
@@ -23,7 +23,7 @@ const PresetSalvo = () => {
                     </p>
                 </div>
             ) : (
-                preset.map((item) => {
+                savedLogs.map((item) => {
                     const {id, nomePreset, codigoGerado} = item
                     
                     return (
@@ -39,7 +39,7 @@ const PresetSalvo = () => {
 
                                 <button 
                                     className="preset-salvo__excluir" 
-                                    onClick={() => handleRemoverPreset(id, setPreset)}
+                                    onClick={() => handleRemoverPreset(id, setSavedLogs)}
                                 >
                                 <DeleteIcon />
                                 Excluir

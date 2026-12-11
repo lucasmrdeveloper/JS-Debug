@@ -4,11 +4,11 @@ import { useGerarCodigo } from "../../../shared/hooks/useGerarCodigo"
 import { useNotificacao } from "../../../shared/hooks/useNotificacao"
 
 import { EditorContext } from "../../../context/EditorContext"
-import { PresetContext } from "../../../context/PresetContext"
+import { SavedLogsContext } from "../../../context/SavedLogsContext"
 
 export const useSalvarPreset = () => {
     const { editorConfig } = useContext(EditorContext)
-    const { setPreset } = useContext(PresetContext)
+    const { setSavedLogs } = useContext(SavedLogsContext)
 
     const codigoGerado = useGerarCodigo()
     const notificar = useNotificacao()
@@ -21,7 +21,7 @@ export const useSalvarPreset = () => {
             codigoGerado: codigoGerado
         }
 
-        setPreset(preset => [...preset, novoPreset])
+        setSavedLogs(savedLogs => [...savedLogs, novoPreset])
         notificar("Log salvo!")
     }
 }
