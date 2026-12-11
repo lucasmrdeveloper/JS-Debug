@@ -1,7 +1,7 @@
 import { useRef, useState } from "react"
 
 import { useModalToggle } from "../hooks/useModalToggle"
-import { useHandleSalvar } from "../hooks/useHandleSalvar"
+import { useSaveLog } from "../hooks/useSaveLog"
 
 import SaveButton from "../../../shared/components/SaveButton"
 
@@ -14,7 +14,7 @@ const Modal = () => {
     const logNameInputRef = useRef(null)
 
     const { openModal, closeModal, dialogRef } = useModalToggle()
-    const handleSalvar = useHandleSalvar()
+    const handleSaveLog = useSaveLog()
 
     return (
         <>
@@ -35,7 +35,7 @@ const Modal = () => {
                 {error && <p className="preset-modal__erro">{error}</p>}
 
                 <CloseIcon  className="preset-modal__fechar" onClick={closeModal} />
-                <SaveButton className="preset-modal__salvar" onClick={() => handleSalvar(logNameInputRef, setError, closeModal)}/>
+                <SaveButton className="preset-modal__salvar" onClick={() => handleSaveLog(logNameInputRef, setError, closeModal)}/>
             </dialog>
 
             <SaveButton onClick={openModal} />

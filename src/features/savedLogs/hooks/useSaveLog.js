@@ -1,6 +1,6 @@
 import { useSalvarPreset } from "./useSalvarPreset"
 
-export const useHandleSalvar = () => {
+export const useSaveLog = () => {
     const salvarPreset = useSalvarPreset()
 
     return (logNameInputRef, setError, closeModal) => {
