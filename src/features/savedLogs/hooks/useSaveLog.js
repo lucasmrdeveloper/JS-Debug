@@ -21,14 +21,14 @@ export const useSaveLog = () => {
             return
         }
 
-        const novoPreset = {
+        const newLog = {
             nomePreset: logName,
             ...editorConfig,
             id: crypto.randomUUID(),
             codigoGerado: generatedCode
         }
 
-        setSavedLogs(savedLogs => [...savedLogs, novoPreset])
+        setSavedLogs(savedLogs => [...savedLogs, newLog])
         notify("Log salvo!")
         logNameInputRef.current.value = ""
         closeModal()
