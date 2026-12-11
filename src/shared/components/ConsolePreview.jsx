@@ -1,9 +1,9 @@
-import { useFormatarDadosPreview } from "../hooks/useFormatarDadosPreview"
+import { useConsolePreviewData } from "../hooks/useConsolePreviewData"
 
 import "../styles/ConsolePreview.css"
 
 const ConsolePreview  = ({ item }) => {
-    const preview = useFormatarDadosPreview(item)
+    const preview = useConsolePreviewData(item)
     
     return (
         <div className="preview__console" style={preview.styles.conteudo}>

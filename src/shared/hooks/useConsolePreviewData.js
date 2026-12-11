@@ -1,7 +1,7 @@
 import { useContext } from "react"
 import { EditorContext } from "../../context/EditorContext"
 
-export const useFormatarDadosPreview = (item) => {
+export const useConsolePreviewData = (item) => {
     const { editorConfig } = useContext(EditorContext)
     const dados = item ?? editorConfig
 
