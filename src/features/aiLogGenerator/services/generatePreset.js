@@ -1,12 +1,12 @@
 const presetSchema = {
     type: "object",
     properties: {
-        tipo: { type: "string" },
-        mensagem: { type: "string" },
-        corTexto: { type: "string" },
-        corFundo: { type: "string" },
+        type: { type: "string" },
+        message: { type: "string" },
+        textColor: { type: "string" },
+        backgroundColor: { type: "string" },
     },
-    required: ["tipo", "mensagem", "corTexto", "corFundo"],
+    required: ["type", "message", "textColor", "backgroundColor"],
     additionalProperties: false,
 }
 
@@ -71,10 +71,10 @@ export const generatePreset = async (description) => {
     const validColor = /^#[0-9A-Fa-f]{6}$/
 
     if (
-        typeof preset.tipo !== "string" ||
-        typeof preset.mensagem !== "string" ||
-        !validColor.test(preset.corTexto) ||
-        !validColor.test(preset.corFundo)
+        typeof preset.type !== "string" ||
+        typeof preset.message !== "string" ||
+        !validColor.test(preset.textColor) ||
+        !validColor.test(preset.backgroundColor)
     ) {
         throw new Error("O Groq retornou um preset inválido.")
     }

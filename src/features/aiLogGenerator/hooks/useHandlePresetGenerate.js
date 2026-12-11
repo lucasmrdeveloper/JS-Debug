@@ -33,7 +33,7 @@ export const useHandlePresetGenerate = (description) => {
                 throw new Error(`Falha na API: ${presetResponse.status}`)
             }
             
-            const { mensagem: message, corFundo: backgroundColor } = await presetResponse.json()
+            const { message, backgroundColor } = await presetResponse.json()
     
             applyLogToEditor(message, backgroundColor)
         }
