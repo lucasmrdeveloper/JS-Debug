@@ -2,9 +2,9 @@ import { presetsIniciais } from "../data/presetsIniciais"
 
 import ItemPreset from "./ItemPreset"
 
-import "../styles/Presets.css"
+import "../styles/LogTemplates.css"
 
-const Presets = () => {
+const LogTemplates = () => {
     return (
         <div className="presets">
             <div className="presets__header">
@@ -26,4 +26,4 @@ const Presets = () => {
     )  
 }
 
-export default Presets
+export default LogTemplates

@@ -1,5 +1,5 @@
 import Intro from "../layouts/Intro/Intro"
-import Presets from "../features/presets/components/Presets"
+import LogTemplates from "../features/presets/components/LogTemplates"
 import GeneratePresetForm from "../features/presets/components/GeneratePreset"
 import Editor from "../features/editor/components/Editor"
 import ColunaDireita from "../layouts/ColunaDireita/ColunaDireita"
@@ -7,7 +7,7 @@ import ColunaDireita from "../layouts/ColunaDireita/ColunaDireita"
 const EditorPage = () => (
     <>
         <Intro />
-        <Presets />
+        <LogTemplates />
         <GeneratePresetForm />
 
         <main className="editor-layout">
