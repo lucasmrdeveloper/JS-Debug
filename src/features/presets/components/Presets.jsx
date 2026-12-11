@@ -1,15 +1,10 @@
-import { useRestorePreset } from "../hooks/useRestorePreset"
-
 import { presetsIniciais } from "../data/presetsIniciais"
 
 import ItemPreset from "./ItemPreset"
-import RestoreIcon from "../../../shared/icons/RestoreIcon"
 
 import "../styles/Presets.css"
 
 const Presets = () => {
-    const handleRestore = useRestorePreset()
-
     return (
         <div className="presets">
             <div className="presets__header">
