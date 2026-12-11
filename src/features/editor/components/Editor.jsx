@@ -1,5 +1,5 @@
 import { useContext } from "react"
-import { useResetEditorConfig } from "../../presets/hooks/useResetEditorConfig"
+import { useResetEditorConfig } from "../hooks/useResetEditorConfig"
 
 import { EditorContext } from "../../../context/EditorContext"
 
