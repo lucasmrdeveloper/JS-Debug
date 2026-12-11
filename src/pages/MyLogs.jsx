@@ -1,6 +1,6 @@
-import SavedLogsList from "../features/presets/components/SavedLogsList"
+import SavedLogsList from "../features/savedLogs/components/SavedLogsList"
 
-import "../features/presets/styles/MyLogs.css"
+import "../features/savedLogs/styles/SavedLogs.css"
 
 const MyLogs = () => {
     return (

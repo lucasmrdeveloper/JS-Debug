@@ -1,5 +1,5 @@
 import { useContext } from "react"
-import { useHandleRemoverPreset } from "../hooks/useHandleRemoverPreset"
+import { useRemoveSavedLog } from "../hooks/useRemoveSavedLog"
 
 import { SavedLogsContext } from "../../../context/SavedLogsContext"
 
@@ -9,7 +9,7 @@ import DeleteIcon from "../../../shared/icons/DeleteIcon"
 
 const SavedLogsList = () => {
     const { savedLogs, setSavedLogs } = useContext(SavedLogsContext)
-    const handleRemoverPreset = useHandleRemoverPreset()
+    const handleRemoveSavedLog = useRemoveSavedLog()
 
     return (
         <div className="meus-presets__itens">
@@ -39,7 +39,7 @@ const SavedLogsList = () => {
 
                                 <button 
                                     className="preset-salvo__excluir" 
-                                    onClick={() => handleRemoverPreset(id, setSavedLogs)}
+                                    onClick={() => handleRemoveSavedLog(id, setSavedLogs)}
                                 >
                                 <DeleteIcon />
                                 Excluir

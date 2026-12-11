@@ -1,6 +1,6 @@
 import { useNotificacao } from "../../../shared/hooks/useNotificacao"
 
-export const useHandleRemoverPreset = () => {
+export const useRemoveSavedLog = () => {
     const notificar = useNotificacao()
     
     return (id, setSavedLogs) => {
