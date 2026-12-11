@@ -6,7 +6,7 @@ import CopyButton from "../../../shared/components/CopyButton"
 import "../styles/GeneratedCode.css"
 
 const GeneratedCode = () => {
-    const codigo = useGenerateCode()
+    const code = useGenerateCode()
     const { erro } = useHandleCopiar()
 
     return (
@@ -14,11 +14,11 @@ const GeneratedCode = () => {
             <div className="codigo__painel">
                 <div className="codigo__header">
                     <span className="codigo__titulo">Javascript</span>
-                    <CopyButton codigo={codigo} className="codigo__copiar" />   
+                    <CopyButton codigo={code} className="codigo__copiar" />   
                 </div>
 
                 <code className="codigo__gerado">
-                    {codigo}
+                    {code}
                 </code>
                 
                 {erro && (
