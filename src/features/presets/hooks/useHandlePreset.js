@@ -1,13 +1,13 @@
 import { useContext } from "react"
 
-import { EstadoContext } from "../../../context/EstadoContext"
+import { EditorContext } from "../../../context/EditorContext"
 
 export const useHandlePreset = () => {
-    const { setEstado } = useContext(EstadoContext)
+    const { setEditorConfig } = useContext(EditorContext)
 
     return (mensagem, cor) => {
-        setEstado(anterior => ({
-            ...anterior,
+        setEditorConfig(currentConfig => ({
+            ...currentConfig,
             message: mensagem,
             backgroundColor: cor
         }))

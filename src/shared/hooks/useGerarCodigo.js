@@ -1,8 +1,8 @@
 import { useContext } from "react"
-import { EstadoContext } from "../../context/EstadoContext"
+import { EditorContext } from "../../context/EditorContext"
 
 export const useGerarCodigo = () => {
-    const { estado } = useContext(EstadoContext)
+    const { editorConfig } = useContext(EditorContext)
 
     const { 
         message,
@@ -13,7 +13,7 @@ export const useGerarCodigo = () => {
         padding,
         borderRadius,
         borderStyle,
-    } = estado
+    } = editorConfig
 
     const codigoGerado = `console.log(
     "%c${message}",

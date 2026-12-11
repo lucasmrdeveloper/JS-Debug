@@ -1,11 +1,11 @@
 import { useContext } from "react"
 
-import { EstadoContext } from "../../../context/EstadoContext"
+import { EditorContext } from "../../../context/EditorContext"
 
 import { initialEditorConfig } from "../../editor/data/initialEditorConfig"
 
 export const useRestorePreset = () => {
-    const { setEstado } = useContext(EstadoContext)
+    const { setEditorConfig } = useContext(EditorContext)
 
-    return () => setEstado(initialEditorConfig)
+    return () => setEditorConfig(initialEditorConfig)
 }

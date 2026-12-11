@@ -3,11 +3,11 @@ import { useContext } from "react"
 import { useGerarCodigo } from "../../../shared/hooks/useGerarCodigo"
 import { useNotificacao } from "../../../shared/hooks/useNotificacao"
 
-import { EstadoContext } from "../../../context/EstadoContext"
+import { EditorContext } from "../../../context/EditorContext"
 import { PresetContext } from "../../../context/PresetContext"
 
 export const useSalvarPreset = () => {
-    const { estado } = useContext(EstadoContext)
+    const { editorConfig } = useContext(EditorContext)
     const { setPreset } = useContext(PresetContext)
 
     const codigoGerado = useGerarCodigo()
@@ -16,7 +16,7 @@ export const useSalvarPreset = () => {
     return (nomePreset) => {
         const novoPreset = {
             nomePreset,
-            ...estado,
+            ...editorConfig,
             id: crypto.randomUUID(),
             codigoGerado: codigoGerado
         }

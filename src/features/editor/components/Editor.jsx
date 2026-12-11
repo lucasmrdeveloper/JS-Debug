@@ -1,7 +1,7 @@
 import { useContext } from "react"
 import { useRestorePreset } from "../../presets/hooks/useRestorePreset"
 
-import { EstadoContext } from "../../../context/EstadoContext"
+import { EditorContext } from "../../../context/EditorContext"
 
 import TextoInput from "./TextoInput"
 import CorInput from "./CorInput"
@@ -12,7 +12,7 @@ import RestoreIcon from "../../../shared/icons/RestoreIcon"
 import "../styles/Editor.css"
 
 const Editor = () => {
-    const { estado } = useContext(EstadoContext)
+    const { editorConfig } = useContext(EditorContext)
     const handleRestore = useRestorePreset()
     
     return (
@@ -29,7 +29,7 @@ const Editor = () => {
             <TextoInput
                 label="Mensagem"
                 id="message"
-                value={estado.message}
+                value={editorConfig.message}
             />
 
             <hr />
@@ -38,13 +38,13 @@ const Editor = () => {
                 <CorInput 
                     label="Cor do Texto"
                     id="textColor"
-                    value={estado.textColor}
+                    value={editorConfig.textColor}
                 />
 
                 <CorInput 
                     label="Cor do Fundo"
                     id="backgroundColor"
-                    value={estado.backgroundColor}
+                    value={editorConfig.backgroundColor}
                 />
             </BoxInputs>
 
@@ -54,13 +54,13 @@ const Editor = () => {
                 <TextoInput
                     label="Tamanho da fonte"
                     id="fontSize"
-                    value={estado.fontSize}
+                    value={editorConfig.fontSize}
                 />
 
                 <TextoInput
                     label="Peso da fonte"
                     id="fontWeight"
-                    value={estado.fontWeight}
+                    value={editorConfig.fontWeight}
                 />
             </BoxInputs>
 
@@ -69,7 +69,7 @@ const Editor = () => {
             <TextoInput
                 label="Espaçamento"
                 id="padding"
-                value={estado.padding}
+                value={editorConfig.padding}
             />
 
             <hr />
@@ -78,13 +78,13 @@ const Editor = () => {
                 <TextoInput
                     label="Raio da Borda"
                     id="borderRadius"
-                    value={estado.borderRadius}
+                    value={editorConfig.borderRadius}
                 />
 
                 <TextoInput
                     label="Borda"
                     id="borderStyle"
-                    value={estado.borderStyle}
+                    value={editorConfig.borderStyle}
                 />
             </BoxInputs>
         </div>

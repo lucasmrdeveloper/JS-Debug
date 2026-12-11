@@ -1,9 +1,9 @@
 import { useContext } from "react"
-import { EstadoContext } from "../../context/EstadoContext"
+import { EditorContext } from "../../context/EditorContext"
 
 export const useFormatarDadosPreview = (item) => {
-    const { estado } = useContext(EstadoContext)
-    const dados = item ?? estado
+    const { editorConfig } = useContext(EditorContext)
+    const dados = item ?? editorConfig
 
     if (!dados) return null
 
