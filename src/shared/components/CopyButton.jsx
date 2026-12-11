@@ -1,17 +1,17 @@
-import { useHandleCopiar } from "../hooks/useHandleCopiar"
+import { useCopyToClipboard } from "../hooks/useCopyToClipboard"
 
 import CopyIcon from "../icons/CopyIcon"
 
 import "../styles/CopyButton.css"
 
 const CopyButton = ({ codigo, className }) => {
-    const { handleCopiar, copiado } = useHandleCopiar()
+    const { handleCopy, copied } = useCopyToClipboard()
 
     return (
-        <button onClick={() => handleCopiar(codigo)} className={`copy-button ${className ?? ""}`}>
+        <button onClick={() => handleCopy(codigo)} className={`copy-button ${className ?? ""}`}>
             <CopyIcon />
 
-            <span>{copiado ? "Copiado!" : "Copiar"}</span>
+            <span>{copied ? "Copiado!" : "Copiar"}</span>
         </button>
     )
 }

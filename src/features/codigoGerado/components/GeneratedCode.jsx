@@ -1,5 +1,5 @@
 import { useGenerateCode } from "../../../shared/hooks/useGenerateCode"
-import { useHandleCopiar } from "../../../shared/hooks/useHandleCopiar"
+import { useCopyToClipboard } from "../../../shared/hooks/useCopyToClipboard"
 
 import CopyButton from "../../../shared/components/CopyButton"
 
@@ -7,7 +7,7 @@ import "../styles/GeneratedCode.css"
 
 const GeneratedCode = () => {
     const code = useGenerateCode()
-    const { erro } = useHandleCopiar()
+    const { error } = useCopyToClipboard()
 
     return (
         <div className="codigo">
@@ -21,7 +21,7 @@ const GeneratedCode = () => {
                     {code}
                 </code>
                 
-                {erro && (
+                {error && (
                     <p className="codigo__erro"> 
                         Não foi possível copiar. Selecione o código e copie manualmente.
                     </p> 
