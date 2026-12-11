@@ -1,7 +1,7 @@
-import { useAtualizarEstado } from "../hooks/useAtualizarEstado"
+import { useUpdateEditorConfig } from "../hooks/useUpdateEditorConfig"
 
 const TextInput = ({ label, id, value }) => {
-    const handleChange = useAtualizarEstado()
+    const handleChange = useUpdateEditorConfig()
 
     return (
         <div>

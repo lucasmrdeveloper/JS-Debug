@@ -1,9 +1,9 @@
-import { useAtualizarEstado } from "../hooks/useAtualizarEstado"
+import { useUpdateEditorConfig } from "../hooks/useUpdateEditorConfig"
 
 import "../styles/ColorInput.css"
 
 const ColorInput = ({ label, id, value }) => {
-    const handleChange = useAtualizarEstado()
+    const handleChange = useUpdateEditorConfig()
 
     return (
         <div>

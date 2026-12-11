@@ -1,16 +1,16 @@
 import { useContext } from "react"
 import { EditorContext } from "../../../context/EditorContext"
 
-export const useAtualizarEstado = () => {
+export const useUpdateEditorConfig = () => {
     const { setEditorConfig } = useContext(EditorContext)
     
     return (e) => {
-        const campo = e.target.id
-        const valor =  e.target.value
+        const field = e.target.id
+        const value = e.target.value
 
         setEditorConfig(currentConfig => ({
             ...currentConfig,
-            [campo]: valor
+            [field]: value
         })) 
     }
 }
