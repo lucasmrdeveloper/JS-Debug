@@ -1,5 +1,5 @@
 import Preview from "../../features/preview/components/Preview"
-import GeneratedCode from "../../features/codigoGerado/components/GeneratedCode"
+import GeneratedCode from "../../features/generatedCode/components/GeneratedCode"
 import Modal from "../../features/presets/components/ModalPreset"
 
 import "./ColunaDireita.css"
