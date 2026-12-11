@@ -5,6 +5,6 @@ export const loadSavedLogs = () => {
     return logs ? JSON.parse(logs) : []
 }
 
-export const salvarPresets = (preset) => {
-    localStorage.setItem(STORAGE_KEY, JSON.stringify(preset))
+export const saveLogs = (logs) => {
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(logs))
 }
