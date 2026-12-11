@@ -3,7 +3,7 @@ import { useSalvarPreset } from "./useSalvarPreset"
 export const useHandleSalvar = () => {
     const salvarPreset = useSalvarPreset()
 
-    return (logNameInputRef, setError, fechar) => {
+    return (logNameInputRef, setError, closeModal) => {
         const nomePreset = logNameInputRef.current.value.trim()
 
         if (!nomePreset) {
@@ -13,6 +13,6 @@ export const useHandleSalvar = () => {
     
         salvarPreset(nomePreset)
         logNameInputRef.current.value = ""
-        fechar()
+        closeModal()
     }
 }

@@ -1,25 +1,25 @@
 import { useEffect, useRef, useState } from "react"
 
 export const useModalToggle = () => {
-    const [modal, setModal] = useState(false)
+    const [isOpen, setIsOpen] = useState(false)
     const dialogRef = useRef(null)
 
-    const abrir = () => setModal(true)
-    const fechar = () => setModal(false)
+    const openModal = () => setIsOpen(true)
+    const closeModal = () => setIsOpen(false)
 
     useEffect(() => {
         if (!dialogRef.current) return
         
-        if (modal) {
+        if (isOpen) {
             dialogRef.current.showModal()
         } else {
             dialogRef.current.close()
         }
-    }, [modal])
+    }, [isOpen])
 
     return{
-        abrir,
-        fechar,
+        openModal,
+        closeModal,
         dialogRef
     }
 }

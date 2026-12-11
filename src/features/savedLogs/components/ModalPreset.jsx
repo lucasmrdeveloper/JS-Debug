@@ -13,7 +13,7 @@ const Modal = () => {
     const [error, setError] = useState("")
     const logNameInputRef = useRef(null)
 
-    const { abrir, fechar, dialogRef } = useModalToggle()
+    const { openModal, closeModal, dialogRef } = useModalToggle()
     const handleSalvar = useHandleSalvar()
 
     return (
@@ -34,11 +34,11 @@ const Modal = () => {
 
                 {error && <p className="preset-modal__erro">{error}</p>}
 
-                <CloseIcon  className="preset-modal__fechar" onClick={fechar} />
-                <SaveButton className="preset-modal__salvar" onClick={() => handleSalvar(logNameInputRef, setError, fechar)}/>
+                <CloseIcon  className="preset-modal__fechar" onClick={closeModal} />
+                <SaveButton className="preset-modal__salvar" onClick={() => handleSalvar(logNameInputRef, setError, closeModal)}/>
             </dialog>
 
-            <SaveButton onClick={abrir} />
+            <SaveButton onClick={openModal} />
         </>
     )
 }
