@@ -1,13 +1,13 @@
 import { EditorProvider } from "../../context/EditorContext"
 import { SavedLogsProvider } from "../../context/SavedLogsContext"
-import { NotificacaoProvider} from "../../context/NotificacaoContext"
+import { NotificationProvider } from "../../context/NotificationContext"
 
 export const AppProviders = ({ children }) => (
     <EditorProvider>
         <SavedLogsProvider>
-            <NotificacaoProvider>
+            <NotificationProvider>
                 {children}
-            </NotificacaoProvider>
+            </NotificationProvider>
         </SavedLogsProvider>
     </EditorProvider>
 )

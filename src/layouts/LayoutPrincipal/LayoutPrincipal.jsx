@@ -1,17 +1,17 @@
 import { useContext } from "react"
 import { Outlet } from "react-router"
 
-import { NotificacaoContext } from "../../context/NotificacaoContext"
+import { NotificationContext } from "../../context/NotificationContext"
 
 import Notificacao from "../../shared/components/Notificacao"
 import Header from "../Header/Header"
 
 const LayoutPrincipal = () => {
-    const { notificacao } = useContext(NotificacaoContext)
+    const { notification } = useContext(NotificationContext)
     
     return (
         <>
-            {notificacao && (<Notificacao texto={notificacao}/>)}
+            {notification && (<Notificacao texto={notification}/>)}
 
             <Header />
             <Outlet />
