@@ -1,5 +1,4 @@
 import { useState } from "react"
-import { copiarCodigo } from "../utils/copiarCodigo"
 
 export const useCopyToClipboard = () => {
     const [copied, setCopied] = useState(false)
@@ -10,7 +9,8 @@ export const useCopyToClipboard = () => {
         setError(false)
         
         try {
-            await copiarCodigo(code)
+            await navigator.clipboard.writeText(code)
+            
             setCopied(true)
     
             setTimeout(() => setCopied(false), 3000)
