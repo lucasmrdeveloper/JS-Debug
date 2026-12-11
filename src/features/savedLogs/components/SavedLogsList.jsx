@@ -3,6 +3,7 @@ import { useRemoveSavedLog } from "../hooks/useRemoveSavedLog"
 
 import { SavedLogsContext } from "../../../context/SavedLogsContext"
 
+import EmptySavedLogs from "./EmptySavedLogs"
 import ConsolePreview from "../../../shared/components/ConsolePreview"
 import CopyButton from "../../../shared/components/CopyButton"
 import DeleteIcon from "../../../shared/icons/DeleteIcon"
@@ -14,14 +15,7 @@ const SavedLogsList = () => {
     return (
         <div className="meus-presets__itens">
             {savedLogs.length === 0 ? (
-                <div className="meus-presets__estado-vazio">
-                    <h3 className="meus-presets__estado-vazio-titulo">
-                        Nenhum log foi salvo ainda
-                    </h3>
-                    <p className="meus-presets__estado-vazio-descricao">
-                        Personalize um estilo no Editor e clique em "Salvar log".
-                    </p>
-                </div>
+                <EmptySavedLogs />
             ) : (
                 savedLogs.map((item) => {
                     const {id, nomePreset, codigoGerado} = item
