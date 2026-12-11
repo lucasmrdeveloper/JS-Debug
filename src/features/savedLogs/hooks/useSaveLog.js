@@ -22,10 +22,10 @@ export const useSaveLog = () => {
         }
 
         const newLog = {
-            nomePreset: logName,
+            logName: logName,
             ...editorConfig,
             id: crypto.randomUUID(),
-            codigoGerado: generatedCode
+            generatedCode: generatedCode
         }
 
         setSavedLogs(savedLogs => [...savedLogs, newLog])
