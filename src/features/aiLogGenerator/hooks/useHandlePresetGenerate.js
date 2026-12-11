@@ -1,5 +1,5 @@
 import { useState } from "react"
-import { useApplyLogToEditor } from "../../presets/hooks/useApplyLogToEditor"
+import { useApplyLogToEditor } from "../../logTemplates/hooks/useApplyLogToEditor"
 import { useNotificacao } from "../../../shared/hooks/useNotificacao"
 
 export const useHandlePresetGenerate = (description) => {
@@ -33,9 +33,9 @@ export const useHandlePresetGenerate = (description) => {
                 throw new Error(`Falha na API: ${presetResponse.status}`)
             }
             
-            const { mensagem, corFundo } = await presetResponse.json()
+            const { mensagem: message, corFundo: backgroundColor } = await presetResponse.json()
     
-            applyLogToEditor(mensagem, corFundo)
+            applyLogToEditor(message, backgroundColor)
         }
         catch {
             notificar("Houve um erro ao gerar o log.")

@@ -5,11 +5,11 @@ import { EditorContext } from "../../../context/EditorContext"
 export const useApplyLogToEditor = () => {
     const { setEditorConfig } = useContext(EditorContext)
 
-    return (mensagem, cor) => {
+    return (message, color) => {
         setEditorConfig(currentConfig => ({
             ...currentConfig,
-            message: mensagem,
-            backgroundColor: cor
+            message: message,
+            backgroundColor: color
         }))
     }
 }
