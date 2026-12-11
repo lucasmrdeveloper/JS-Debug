@@ -6,7 +6,7 @@ import { NotificationContext } from "../../context/NotificationContext"
 import Notification from "../../shared/components/Notification"
 import Header from "../Header/Header"
 
-const LayoutPrincipal = () => {
+const MainLayout = () => {
     const { notification } = useContext(NotificationContext)
     
     return (
@@ -19,4 +19,4 @@ const LayoutPrincipal = () => {
     )
 }
 
-export default LayoutPrincipal
+export default MainLayout

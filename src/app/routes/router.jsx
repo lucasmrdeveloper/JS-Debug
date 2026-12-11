@@ -1,12 +1,12 @@
 import { createBrowserRouter } from "react-router"
 
-import LayoutPrincipal from "../../layouts/LayoutPrincipal/LayoutPrincipal"
+import MainLayout from "../../layouts/MainLayout/MainLayout"
 import App from "../App"
 import MeusPresets from "../../pages/MeusPresets"
 
 export const router = createBrowserRouter([
   {
-    element: <LayoutPrincipal />,
+    element: <MainLayout />,
     children: [
       { index: true, element: <App /> },
       { path: "meus-logs", element: <MeusPresets/> },
