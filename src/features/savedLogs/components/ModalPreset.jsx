@@ -10,7 +10,7 @@ import CloseIcon from "../../../shared/icons/CloseIcon"
 import "../styles/ModalPreset.css"
 
 const Modal = () => {
-    const [erro, setErro] = useState("")
+    const [error, setError] = useState("")
     const inputRef = useRef(null)
 
     const { abrir, fechar, dialogRef } = useModalToggle()
@@ -28,14 +28,14 @@ const Modal = () => {
                     type="text" 
                     id="preset-nome" 
                     ref={inputRef} 
-                    onChange={() => setErro("")}
-                    className={`preset-modal__input${erro ? "--erro" : ""}`}
+                    onChange={() => setError("")}
+                    className={`preset-modal__input${error ? "--erro" : ""}`}
                 ></input>
 
-                {erro && <p className="preset-modal__erro">{erro}</p>}
+                {error && <p className="preset-modal__erro">{error}</p>}
 
                 <CloseIcon  className="preset-modal__fechar" onClick={fechar} />
-                <SaveButton className="preset-modal__salvar" onClick={() => handleSalvar(inputRef, setErro, fechar)}/>
+                <SaveButton className="preset-modal__salvar" onClick={() => handleSalvar(inputRef, setError, fechar)}/>
             </dialog>
 
             <SaveButton onClick={abrir} />

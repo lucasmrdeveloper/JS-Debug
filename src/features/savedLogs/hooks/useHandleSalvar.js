@@ -3,11 +3,11 @@ import { useSalvarPreset } from "./useSalvarPreset"
 export const useHandleSalvar = () => {
     const salvarPreset = useSalvarPreset()
 
-    return (inputRef, setErro, fechar) => {
+    return (inputRef, setError, fechar) => {
         const nomePreset = inputRef.current.value.trim()
 
         if (!nomePreset) {
-            setErro("O campo está vazio, digite um nome para o log.")
+            setError("O campo está vazio, digite um nome para o log.")
             return
         }
     
