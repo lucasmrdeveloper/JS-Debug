@@ -8,14 +8,14 @@ import "./Header.css"
 
 const links = [
     {
-        nome: "Editor",
-        icone: <EditorIcon />,
-        caminho: "/"
+        name: "Editor",
+        icon: <EditorIcon />,
+        path: "/"
     },
     {
-        nome: "Meus Logs",
-        icone: <SavedIcon />,
-        caminho: "/meus-logs"
+        name: "Meus Logs",
+        icon: <SavedIcon />,
+        path: "/meus-logs"
     }
 ]
 
@@ -33,14 +33,14 @@ const Header = () => (
 
         <nav>
             <ul className="header__menu">
-                {links.map(({nome, icone, caminho}) =>
-                    <li key={nome}>
+                {links.map(({ name, icon, path }) =>
+                    <li key={name}>
                         <NavLink
-                            to={caminho}
+                            to={path}
                             className="header__menu-link"
                         >
-                            {icone}
-                            {nome}
+                            {icon}
+                            {name}
                         </NavLink>
                     </li>
                 )}
