@@ -15,9 +15,8 @@ export const useGenerateCode = () => {
         borderStyle,
     } = editorConfig
 
-    const codigoGerado = `console.log(
-    "%c${message}",
-    "color: ${textColor};  background-color: ${backgroundColor};  font-size: ${fontSize};  font-weight: ${fontWeight};  padding: ${padding};  border-radius: ${borderRadius}; border: ${borderStyle};" \n)`
+    const generatedCode = `console.log(
+    "%c${message}", "color: ${textColor};  background-color: ${backgroundColor};  font-size: ${fontSize};  font-weight: ${fontWeight};  padding: ${padding};  border-radius: ${borderRadius}; border: ${borderStyle};" \n)`
     
-    return codigoGerado
+    return generatedCode
 }

@@ -10,7 +10,7 @@ export const useSaveLog = () => {
     const { editorConfig } = useContext(EditorContext)
     const { setSavedLogs } = useContext(SavedLogsContext)
    
-    const codigoGerado = useGenerateCode()
+    const generatedCode = useGenerateCode()
     const notify = useNotification()
 
     return (logNameInputRef, setError, closeModal) => {
@@ -25,7 +25,7 @@ export const useSaveLog = () => {
             nomePreset: logName,
             ...editorConfig,
             id: crypto.randomUUID(),
-            codigoGerado: codigoGerado
+            codigoGerado: generatedCode
         }
 
         setSavedLogs(savedLogs => [...savedLogs, novoPreset])
