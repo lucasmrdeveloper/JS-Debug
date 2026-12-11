@@ -1,6 +1,6 @@
 import { useHandlePreset } from "../hooks/useHandlePreset"
 
-const ItemPreset = ({ id, tipo, mensagem, cor }) => {
+const LogTemplateItem = ({ id, tipo, mensagem, cor }) => {
     const handlePreset = useHandlePreset()
 
     return (
@@ -14,4 +14,4 @@ const ItemPreset = ({ id, tipo, mensagem, cor }) => {
     )
 }
 
-export default ItemPreset
+export default LogTemplateItem

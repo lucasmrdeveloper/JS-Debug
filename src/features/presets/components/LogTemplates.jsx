@@ -1,6 +1,6 @@
 import { presetsIniciais } from "../data/presetsIniciais"
 
-import ItemPreset from "./ItemPreset"
+import LogTemplateItem from "./LogTemplateItem"
 
 import "../styles/LogTemplates.css"
 
@@ -13,7 +13,7 @@ const LogTemplates = () => {
 
             <div className="presets__itens">
                 {presetsIniciais.map(({ id, tipo, mensagem, cor }) =>
-                    <ItemPreset
+                    <LogTemplateItem
                         key={id}
                         id={id}
                         tipo={tipo}
