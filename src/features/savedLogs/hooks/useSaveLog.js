@@ -1,7 +1,17 @@
-import { useSalvarPreset } from "./useSalvarPreset"
+import { useContext } from "react"
+
+import { useGenerateCode } from "../../../shared/hooks/useGenerateCode"
+import { useNotification } from "../../../shared/hooks/useNotification"
+
+import { EditorContext } from "../../../context/EditorContext"
+import { SavedLogsContext } from "../../../context/SavedLogsContext"
 
 export const useSaveLog = () => {
-    const salvarPreset = useSalvarPreset()
+    const { editorConfig } = useContext(EditorContext)
+    const { setSavedLogs } = useContext(SavedLogsContext)
+   
+    const codigoGerado = useGenerateCode()
+    const notify = useNotification()
 
     return (logNameInputRef, setError, closeModal) => {
         const logName = logNameInputRef.current.value.trim()
@@ -10,8 +20,16 @@ export const useSaveLog = () => {
             setError("O campo está vazio, digite um nome para o log.")
             return
         }
-    
-        salvarPreset(logName)
+
+        const novoPreset = {
+            nomePreset: logName,
+            ...editorConfig,
+            id: crypto.randomUUID(),
+            codigoGerado: codigoGerado
+        }
+
+        setSavedLogs(savedLogs => [...savedLogs, novoPreset])
+        notify("Log salvo!")
         logNameInputRef.current.value = ""
         closeModal()
     }
