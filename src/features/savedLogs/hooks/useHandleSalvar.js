@@ -3,8 +3,8 @@ import { useSalvarPreset } from "./useSalvarPreset"
 export const useHandleSalvar = () => {
     const salvarPreset = useSalvarPreset()
 
-    return (inputRef, setError, fechar) => {
-        const nomePreset = inputRef.current.value.trim()
+    return (logNameInputRef, setError, fechar) => {
+        const nomePreset = logNameInputRef.current.value.trim()
 
         if (!nomePreset) {
             setError("O campo está vazio, digite um nome para o log.")
@@ -12,7 +12,7 @@ export const useHandleSalvar = () => {
         }
     
         salvarPreset(nomePreset)
-        inputRef.current.value = ""
+        logNameInputRef.current.value = ""
         fechar()
     }
 }

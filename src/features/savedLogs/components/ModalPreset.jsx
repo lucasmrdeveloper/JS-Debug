@@ -11,7 +11,7 @@ import "../styles/ModalPreset.css"
 
 const Modal = () => {
     const [error, setError] = useState("")
-    const inputRef = useRef(null)
+    const logNameInputRef = useRef(null)
 
     const { abrir, fechar, dialogRef } = useModalToggle()
     const handleSalvar = useHandleSalvar()
@@ -27,7 +27,7 @@ const Modal = () => {
                 <input 
                     type="text" 
                     id="preset-nome" 
-                    ref={inputRef} 
+                    ref={logNameInputRef} 
                     onChange={() => setError("")}
                     className={`preset-modal__input${error ? "--erro" : ""}`}
                 ></input>
@@ -35,7 +35,7 @@ const Modal = () => {
                 {error && <p className="preset-modal__erro">{error}</p>}
 
                 <CloseIcon  className="preset-modal__fechar" onClick={fechar} />
-                <SaveButton className="preset-modal__salvar" onClick={() => handleSalvar(inputRef, setError, fechar)}/>
+                <SaveButton className="preset-modal__salvar" onClick={() => handleSalvar(logNameInputRef, setError, fechar)}/>
             </dialog>
 
             <SaveButton onClick={abrir} />
