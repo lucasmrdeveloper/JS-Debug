@@ -8,20 +8,20 @@ export const useConsolePreviewData = (item) => {
     if (!dados) return null
 
     return {
-        message: dados.message ?? dados.mensagem,
+        message: dados.message,
 
         styles : {
             conteudo: {
-                padding: dados.padding ?? dados.espacamento,
-                backgroundColor: dados.backgroundColor ?? dados.corFundo,
-                borderRadius: dados.borderRadius ?? dados.raioBorda,
-                border: dados.borderStyle ?? dados.borda
+                padding: dados.padding,
+                backgroundColor: dados.backgroundColor,
+                borderRadius: dados.borderRadius,
+                border: dados.borderStyle
             },
 
             texto: {
-                color: dados.textColor ?? dados.corTexto,
-                fontSize: dados.fontSize ?? dados.tamanhoFonte,
-                fontWeight: dados.fontWeight ?? dados.pesoFonte
+                color: dados.textColor,
+                fontSize: dados.fontSize,
+                fontWeight: dados.fontWeight
             }
         }
     }
