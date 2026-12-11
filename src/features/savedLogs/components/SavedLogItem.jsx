@@ -1,8 +1,11 @@
+import { useRemoveSavedLog } from "../hooks/useRemoveSavedLog"
+
 import ConsolePreview from "../../../shared/components/ConsolePreview"
 import CopyButton from "../../../shared/components/CopyButton"
 import DeleteIcon from "../../../shared/icons/DeleteIcon"
 
-const SavedLogItem = ({ item, onRemove }) => {
+const SavedLogItem = ({ item, setSavedLogs }) => {
+    const handleRemoveSavedLog = useRemoveSavedLog()
     const { nomePreset, codigoGerado } = item
 
     return (
@@ -18,7 +21,7 @@ const SavedLogItem = ({ item, onRemove }) => {
 
                 <button
                     className="preset-salvo__excluir"
-                    onClick={onRemove}
+                    onClick={() => handleRemoveSavedLog(item.id, setSavedLogs)}
                 >
                     <DeleteIcon />
                     Excluir
