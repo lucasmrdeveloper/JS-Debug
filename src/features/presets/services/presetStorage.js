@@ -1,4 +1,4 @@
-const STORAGE_KEY = "presets"
+const STORAGE_KEY = "savedLogs"
 
 export const loadSavedLogs = () => {
     const logs = localStorage.getItem(STORAGE_KEY)
