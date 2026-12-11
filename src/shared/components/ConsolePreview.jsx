@@ -6,8 +6,8 @@ const ConsolePreview  = ({ item }) => {
     const preview = useConsolePreviewData(item)
     
     return (
-        <div className="preview__console" style={preview.styles.conteudo}>
-            <p style={preview.styles.texto}>{preview.message}</p>
+        <div className="preview__console" style={preview.styles.content}>
+            <p style={preview.styles.text}>{preview.message}</p>
         </div> 
     )
 }

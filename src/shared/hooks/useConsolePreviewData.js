@@ -11,14 +11,14 @@ export const useConsolePreviewData = (item) => {
         message: previewData.message,
 
         styles : {
-            conteudo: {
+            content: {
                 padding: previewData.padding,
                 backgroundColor: previewData.backgroundColor,
                 borderRadius: previewData.borderRadius,
                 border: previewData.borderStyle
             },
 
-            texto: {
+            text: {
                 color: previewData.textColor,
                 fontSize: previewData.fontSize,
                 fontWeight: previewData.fontWeight
