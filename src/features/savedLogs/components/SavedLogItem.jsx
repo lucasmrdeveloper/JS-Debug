@@ -6,11 +6,11 @@ import DeleteIcon from "../../../shared/icons/DeleteIcon"
 
 const SavedLogItem = ({ item, setSavedLogs }) => {
     const handleRemoveSavedLog = useRemoveSavedLog()
-    const { logNome, generatedCode } = item
+    const { logName, generatedCode } = item
 
     return (
         <div className="preset-salvo">
-            <h2 className="preset-salvo__titulo">{logNome}</h2>
+            <h2 className="preset-salvo__titulo">{logName}</h2>
 
             <div className="preset-salvo__preview">
                 <ConsolePreview item={item} />
