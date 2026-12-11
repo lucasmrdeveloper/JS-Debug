@@ -1,4 +1,4 @@
-import { generatePreset } from "../../src/features/presets/services/generatePreset.js"
+import { generatePreset } from "../../src/features/aiLogGenerator/services/generatePreset.js"
 
 export default async (req, res) => {
     if (req.method !== "POST") {

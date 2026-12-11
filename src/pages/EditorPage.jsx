@@ -1,6 +1,6 @@
 import Intro from "../layouts/Intro/Intro"
 import LogTemplates from "../features/presets/components/LogTemplates"
-import GeneratePresetForm from "../features/presets/components/GeneratePreset"
+import GeneratePresetForm from "../features/aiLogGenerator/components/GeneratePreset"
 import Editor from "../features/editor/components/Editor"
 import ColunaDireita from "../layouts/ColunaDireita/ColunaDireita"
 

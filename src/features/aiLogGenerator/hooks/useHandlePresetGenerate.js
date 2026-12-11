@@ -1,5 +1,5 @@
 import { useState } from "react"
-import { useHandlePreset } from "../hooks/useHandlePreset"
+import { useHandlePreset } from "../../presets/hooks/useHandlePreset"
 import { useNotificacao } from "../../../shared/hooks/useNotificacao"
 
 export const useHandlePresetGenerate = (description) => {
