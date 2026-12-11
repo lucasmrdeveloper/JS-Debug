@@ -1,5 +1,5 @@
 import { useContext } from "react"
-import { useRestorePreset } from "../../presets/hooks/useRestorePreset"
+import { useResetEditorConfig } from "../../presets/hooks/useResetEditorConfig"
 
 import { EditorContext } from "../../../context/EditorContext"
 
@@ -13,14 +13,14 @@ import "../styles/Editor.css"
 
 const Editor = () => {
     const { editorConfig } = useContext(EditorContext)
-    const handleRestore = useRestorePreset()
+    const resetEditorConfig = useResetEditorConfig()
     
     return (
         <div className="editor">
             <button 
                     className="editor__restore"
                     type="button"
-                    onClick={() => handleRestore()}
+                    onClick={resetEditorConfig}
                 >
                     <RestoreIcon/>
                     Restaurar
