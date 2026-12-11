@@ -4,14 +4,14 @@ export const useSaveLog = () => {
     const salvarPreset = useSalvarPreset()
 
     return (logNameInputRef, setError, closeModal) => {
-        const nomePreset = logNameInputRef.current.value.trim()
+        const logName = logNameInputRef.current.value.trim()
 
-        if (!nomePreset) {
+        if (!logName) {
             setError("O campo está vazio, digite um nome para o log.")
             return
         }
     
-        salvarPreset(nomePreset)
+        salvarPreset(logName)
         logNameInputRef.current.value = ""
         closeModal()
     }

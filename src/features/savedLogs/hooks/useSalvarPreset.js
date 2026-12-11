@@ -13,9 +13,9 @@ export const useSalvarPreset = () => {
     const codigoGerado = useGenerateCode()
     const notify = useNotification()
 
-    return (nomePreset) => {
+    return (logName) => {
         const novoPreset = {
-            nomePreset,
+            nomePreset: logName,
             ...editorConfig,
             id: crypto.randomUUID(),
             codigoGerado: codigoGerado
