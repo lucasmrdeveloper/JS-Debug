@@ -1,4 +1,4 @@
-import { presetsIniciais } from "../data/presetsIniciais"
+import { initialLogTemplates } from "../data/initialLogTemplates"
 
 import LogTemplateItem from "./LogTemplateItem"
 
@@ -12,13 +12,13 @@ const LogTemplates = () => {
             </div>
 
             <div className="presets__itens">
-                {presetsIniciais.map(({ id, tipo, mensagem, cor }) =>
+                {initialLogTemplates.map(({ id, type, message, color }) =>
                     <LogTemplateItem
                         key={id}
                         id={id}
-                        tipo={tipo}
-                        mensagem={mensagem}
-                        cor={cor}
+                        type={type}
+                        message={message}
+                        color={color}
                     />
                 )}
             </div>

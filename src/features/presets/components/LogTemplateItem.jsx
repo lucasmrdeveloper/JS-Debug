@@ -1,15 +1,15 @@
 import { useHandlePreset } from "../hooks/useHandlePreset"
 
-const LogTemplateItem = ({ id, tipo, mensagem, cor }) => {
+const LogTemplateItem = ({ id, type, message, color }) => {
     const handlePreset = useHandlePreset()
 
     return (
         <button
             type="button"
             className={`preset__card preset__card--${id}`}
-            onClick={() => handlePreset(mensagem, cor)}
+            onClick={() => handlePreset(message, color)}
         >
-            <h2 className="preset-card__titulo">{tipo}</h2>
+            <h2 className="preset-card__titulo">{type}</h2>
         </button>
     )
 }
