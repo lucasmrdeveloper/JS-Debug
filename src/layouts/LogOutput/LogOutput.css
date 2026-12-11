@@ -1,9 +1,9 @@
-.coluna__direita {
+.log-output {
     width: 60%;
 }
 
 @media (max-width: 1024px) {
-    .coluna__direita {
+    .log-output {
         width: 100%;
     }
 }

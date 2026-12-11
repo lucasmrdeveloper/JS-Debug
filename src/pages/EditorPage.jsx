@@ -2,7 +2,7 @@ import Intro from "../layouts/Intro/Intro"
 import LogTemplates from "../features/logTemplates/components/LogTemplates"
 import GeneratePresetForm from "../features/aiLogGenerator/components/GeneratePreset"
 import Editor from "../features/editor/components/Editor"
-import ColunaDireita from "../layouts/ColunaDireita/ColunaDireita"
+import LogOutput from "../layouts/LogOutput/LogOutput"
 
 const EditorPage = () => (
     <>
@@ -12,7 +12,7 @@ const EditorPage = () => (
 
         <main className="editor-layout">
           <Editor />
-          <ColunaDireita />
+          <LogOutput />
         </main>
     </>
 )

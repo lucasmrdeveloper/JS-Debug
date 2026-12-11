@@ -2,11 +2,11 @@ import Preview from "../../features/preview/components/Preview"
 import GeneratedCode from "../../features/generatedCode/components/GeneratedCode"
 import SaveLogModal from "../../features/savedLogs/components/SaveLogModal"
 
-import "./ColunaDireita.css"
+import "./LogOutput.css"
 
-const ColunaDireita = () => {
+const LogOutput = () => {
     return (
-        <aside className="coluna__direita">
+        <aside className="log-output">
             <Preview />
             <GeneratedCode />
             <SaveLogModal />
@@ -14,4 +14,4 @@ const ColunaDireita = () => {
     )   
 }
 
-export default ColunaDireita
+export default LogOutput
