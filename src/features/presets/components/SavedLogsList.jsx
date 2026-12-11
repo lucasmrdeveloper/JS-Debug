@@ -35,7 +35,7 @@ const SavedLogsList = () => {
                             </div>
 
                             <div className="preset-salvo__actions">
-                                <CopyButton codigo={codigoGerado}/>
+                                <CopyButton code={codigoGerado}/>
 
                                 <button 
                                     className="preset-salvo__excluir" 

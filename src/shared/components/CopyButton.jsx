@@ -4,11 +4,11 @@ import CopyIcon from "../icons/CopyIcon"
 
 import "../styles/CopyButton.css"
 
-const CopyButton = ({ codigo, className }) => {
+const CopyButton = ({ code, className }) => {
     const { handleCopy, copied } = useCopyToClipboard()
 
     return (
-        <button onClick={() => handleCopy(codigo)} className={`copy-button ${className ?? ""}`}>
+        <button onClick={() => handleCopy(code)} className={`copy-button ${className ?? ""}`}>
             <CopyIcon />
 
             <span>{copied ? "Copiado!" : "Copiar"}</span>

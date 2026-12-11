@@ -14,7 +14,7 @@ const GeneratedCode = () => {
             <div className="codigo__painel">
                 <div className="codigo__header">
                     <span className="codigo__titulo">Javascript</span>
-                    <CopyButton codigo={code} className="codigo__copiar" />   
+                    <CopyButton code={code} className="codigo__copiar" />   
                 </div>
 
                 <code className="codigo__gerado">
