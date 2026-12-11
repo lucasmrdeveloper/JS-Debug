@@ -1,4 +1,4 @@
-import { useGerarCodigo } from "../../../shared/hooks/useGerarCodigo"
+import { useGenerateCode } from "../../../shared/hooks/useGenerateCode"
 import { useHandleCopiar } from "../../../shared/hooks/useHandleCopiar"
 
 import CopyButton from "../../../shared/components/CopyButton"
@@ -6,7 +6,7 @@ import CopyButton from "../../../shared/components/CopyButton"
 import "../styles/GeneratedCode.css"
 
 const GeneratedCode = () => {
-    const codigo = useGerarCodigo()
+    const codigo = useGenerateCode()
     const { erro } = useHandleCopiar()
 
     return (

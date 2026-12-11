@@ -1,7 +1,7 @@
 import { useContext } from "react"
 import { EditorContext } from "../../context/EditorContext"
 
-export const useGerarCodigo = () => {
+export const useGenerateCode = () => {
     const { editorConfig } = useContext(EditorContext)
 
     const { 

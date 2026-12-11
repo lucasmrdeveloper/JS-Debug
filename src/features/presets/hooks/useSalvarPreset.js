@@ -1,6 +1,6 @@
 import { useContext } from "react"
 
-import { useGerarCodigo } from "../../../shared/hooks/useGerarCodigo"
+import { useGenerateCode } from "../../../shared/hooks/useGenerateCode"
 import { useNotificacao } from "../../../shared/hooks/useNotificacao"
 
 import { EditorContext } from "../../../context/EditorContext"
@@ -10,7 +10,7 @@ export const useSalvarPreset = () => {
     const { editorConfig } = useContext(EditorContext)
     const { setSavedLogs } = useContext(SavedLogsContext)
 
-    const codigoGerado = useGerarCodigo()
+    const codigoGerado = useGenerateCode()
     const notificar = useNotificacao()
 
     return (nomePreset) => {
