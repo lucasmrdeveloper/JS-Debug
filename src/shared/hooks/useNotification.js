@@ -2,11 +2,11 @@ import { useContext } from "react"
 
 import { NotificationContext } from "../../context/NotificationContext"
 
-export const useNotificacao = () => {
+export const useNotification = () => {
     const { setNotification } = useContext(NotificationContext)
 
-    return (mensagem) => {
-        setNotification(mensagem)
+    return (message) => {
+        setNotification(message)
         
         setTimeout(() => {
             setNotification(null)

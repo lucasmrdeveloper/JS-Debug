@@ -1,13 +1,13 @@
-import { useNotificacao } from "../../../shared/hooks/useNotificacao"
+import { useNotification } from "../../../shared/hooks/useNotification"
 
 export const useRemoveSavedLog = () => {
-    const notificar = useNotificacao()
+    const notify = useNotification()
     
     return (id, setSavedLogs) => {
         setSavedLogs(savedLogs => 
             savedLogs.filter(savedLog => savedLog.id !== id)
         )
 
-        notificar("Log removido!")
+        notify("Log removido!")
     }
 }

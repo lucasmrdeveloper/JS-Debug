@@ -1,11 +1,11 @@
 import { useState } from "react"
 import { useApplyLogToEditor } from "../../logTemplates/hooks/useApplyLogToEditor"
-import { useNotificacao } from "../../../shared/hooks/useNotificacao"
+import { useNotification } from "../../../shared/hooks/useNotification"
 
 export const useHandlePresetGenerate = (description) => {
     const [isGeneratingLog, setIsGeneratingLog] = useState(false)
     const applyLogToEditor = useApplyLogToEditor()
-    const notificar = useNotificacao()
+    const notify = useNotification()
 
     const handleGenerate = async (e) => {
         e.preventDefault()
@@ -13,7 +13,7 @@ export const useHandlePresetGenerate = (description) => {
         const cleanDescription = description.trim()
         
         if (cleanDescription.length < 5) {
-            notificar("Descreva o log que você precisa, com pelo menos 5 caracteres.")
+            notify("Descreva o log que você precisa, com pelo menos 5 caracteres.")
             
             return
         }
@@ -38,7 +38,7 @@ export const useHandlePresetGenerate = (description) => {
             applyLogToEditor(message, backgroundColor)
         }
         catch {
-            notificar("Houve um erro ao gerar o log.")
+            notify("Houve um erro ao gerar o log.")
         } 
         finally {
             setIsGeneratingLog(false)
