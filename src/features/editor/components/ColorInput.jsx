@@ -1,15 +1,15 @@
 import { useAtualizarEstado } from "../hooks/useAtualizarEstado"
 
-import "../styles/CorInput.css"
+import "../styles/ColorInput.css"
 
-const CorInput = ({ label, id, value }) => {
+const ColorInput = ({ label, id, value }) => {
     const handleChange = useAtualizarEstado()
 
     return (
         <div>
             <label htmlFor={id}>{label}</label>
             
-            <div className="editor-cor__box">
+            <div className="editor-color__box">
                 <input 
                     type="color"  
                     id={id}
@@ -28,4 +28,4 @@ const CorInput = ({ label, id, value }) => {
     )
 }
 
-export default CorInput
+export default ColorInput

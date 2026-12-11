@@ -1,9 +1,9 @@
-.editor-cor__box {
+.editor-color__box {
     display: flex;
     gap: 5px;
 }
 
-.editor-cor__box input[type="color"] {
+.editor-color__box input[type="color"] {
     -webkit-appearance: none;
     appearance: none;
     padding: 0;
@@ -13,10 +13,10 @@
     cursor: pointer;
 }
 
-.editor-cor__box input[type="color"]::-webkit-color-swatch-wrapper {
+.editor-color__box input[type="color"]::-webkit-color-swatch-wrapper {
     padding: 0;
 }
 
-.editor-cor__box input[type="color"]::-webkit-color-swatch {
+.editor-color__box input[type="color"]::-webkit-color-swatch {
     border-radius: 10px;
 }

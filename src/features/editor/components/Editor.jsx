@@ -3,8 +3,8 @@ import { useRestorePreset } from "../../presets/hooks/useRestorePreset"
 
 import { EditorContext } from "../../../context/EditorContext"
 
-import TextoInput from "./TextoInput"
-import CorInput from "./CorInput"
+import TextInput from "./TextInput"
+import ColorInput from "./ColorInput"
 import BoxInputs from "./BoxInputs"
 
 import RestoreIcon from "../../../shared/icons/RestoreIcon"
@@ -26,7 +26,7 @@ const Editor = () => {
                     Restaurar
             </button>
 
-            <TextoInput
+            <TextInput
                 label="Mensagem"
                 id="message"
                 value={editorConfig.message}
@@ -35,13 +35,13 @@ const Editor = () => {
             <hr />
 
             <BoxInputs>
-                <CorInput 
+                <ColorInput 
                     label="Cor do Texto"
                     id="textColor"
                     value={editorConfig.textColor}
                 />
 
-                <CorInput 
+                <ColorInput 
                     label="Cor do Fundo"
                     id="backgroundColor"
                     value={editorConfig.backgroundColor}
@@ -51,13 +51,13 @@ const Editor = () => {
             <hr />
 
             <BoxInputs>
-                <TextoInput
+                <TextInput
                     label="Tamanho da fonte"
                     id="fontSize"
                     value={editorConfig.fontSize}
                 />
 
-                <TextoInput
+                <TextInput
                     label="Peso da fonte"
                     id="fontWeight"
                     value={editorConfig.fontWeight}
@@ -66,7 +66,7 @@ const Editor = () => {
 
             <hr />
 
-            <TextoInput
+            <TextInput
                 label="Espaçamento"
                 id="padding"
                 value={editorConfig.padding}
@@ -75,13 +75,13 @@ const Editor = () => {
             <hr />
       
             <BoxInputs>
-                <TextoInput
+                <TextInput
                     label="Raio da Borda"
                     id="borderRadius"
                     value={editorConfig.borderRadius}
                 />
 
-                <TextoInput
+                <TextInput
                     label="Borda"
                     id="borderStyle"
                     value={editorConfig.borderStyle}

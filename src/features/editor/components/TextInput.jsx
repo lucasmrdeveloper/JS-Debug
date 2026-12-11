@@ -1,6 +1,6 @@
 import { useAtualizarEstado } from "../hooks/useAtualizarEstado"
 
-const TextoInput = ({ label, id, value }) => {
+const TextInput = ({ label, id, value }) => {
     const handleChange = useAtualizarEstado()
 
     return (
@@ -17,4 +17,4 @@ const TextoInput = ({ label, id, value }) => {
     )
 }
 
-export default TextoInput
+export default TextInput
