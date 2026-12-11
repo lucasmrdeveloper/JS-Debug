@@ -1,8 +1,8 @@
 const STORAGE_KEY = "presets"
 
-export const carregarPresets = () => {
-    const dados = localStorage.getItem(STORAGE_KEY)
-    return dados ? JSON.parse(dados) : []
+export const loadSavedLogs = () => {
+    const logs = localStorage.getItem(STORAGE_KEY)
+    return logs ? JSON.parse(logs) : []
 }
 
 export const salvarPresets = (preset) => {

@@ -1,11 +1,11 @@
 import { useState, useEffect, createContext } from "react"
 
-import { carregarPresets, salvarPresets } from "../features/presets/services/presetStorage"
+import { loadSavedLogs, salvarPresets } from "../features/presets/services/presetStorage"
 
 export const SavedLogsContext = createContext()
 
 export const SavedLogsProvider = ({ children }) => {
-    const [savedLogs, setSavedLogs] = useState(() => carregarPresets())
+    const [savedLogs, setSavedLogs] = useState(() => loadSavedLogs())
 
     useEffect(() => {
         salvarPresets(savedLogs)
